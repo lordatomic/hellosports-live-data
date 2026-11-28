@@ -30,6 +30,18 @@
    "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4741984&key=9f39972b67d6ce22189507d008acwc26",
    "h2": ""
   },
+  "8eb756f3f3445c8f": {
+   "t": "Elche vs Atletico Madrid",
+   "l": "beIN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8eb756f3f3445c8f",
+   "h2": ""
+  },
+  "9cebe5578be0f8bb": {
+   "t": "Elche vs Atletico Madrid",
+   "l": "PREMIER SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9cebe5578be0f8bb",
+   "h2": ""
+  },
   "ba8b47ab": {
    "t": "Al Hazm vs Al Nassr FC Riyadh",
    "l": "Spanish",
@@ -69,7 +81,23 @@
     "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
    },
    "title": "Manchester United vs Brentford - SKY SPORT PL - AQ"
+  },
+  "8eb756f3f3445c8f": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
+   },
+   "title": "Elche vs Atletico Madrid - beIN SPORTS - AQ"
+  },
+  "9cebe5578be0f8bb": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "1a5df53609ebc9857898c490f4724918": "77f62980d582ec541280796acf8b2d19"
+   },
+   "title": "Elche vs Atletico Madrid - PREMIER SPORTS - AQ"
   }
  },
- "updated": "2026-11-28T15:23:59+00:00"
+ "updated": "2026-11-28T16:38:41+00:00"
 }
