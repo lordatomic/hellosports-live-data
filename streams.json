@@ -84,6 +84,12 @@
    "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4750774&key=9f39972b67d6ce22189507d008acwc26",
    "h2": ""
   },
+  "7db03d6b75c3d493": {
+   "t": "Real Madrid vs Alaves",
+   "l": "DAZN SPORTS - AQ [Multi Audio]",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7db03d6b75c3d493",
+   "h2": ""
+  },
   "8eb756f3f3445c8f": {
    "t": "Elche vs Atletico Madrid",
    "l": "beIN SPORTS - AQ",
@@ -192,6 +198,14 @@
    },
    "title": "Real Madrid vs Alaves - FANCODE HD"
   },
+  "7db03d6b75c3d493": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ygfug1shxj/out/v1/93ba7474ae0244039bec850154d4b244/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "f77dc77e68829af856efb7e25bca045e": "8dd9b4428e1e659b059133f9fe33c568"
+   },
+   "title": "Real Madrid vs Alaves - DAZN SPORTS - AQ [Multi Audio]"
+  },
   "8eb756f3f3445c8f": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -217,5 +231,5 @@
    "title": "Elche vs Atletico Madrid - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-11-28T20:03:40+00:00"
+ "updated": "2026-11-28T20:07:04+00:00"
 }
