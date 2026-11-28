@@ -12,6 +12,18 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=80c9b453dd203fbf",
    "h2": ""
   },
+  "4a030cf7f8bcf639": {
+   "t": "Manchester United vs Brentford",
+   "l": "PEACOCK ENG",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=4a030cf7f8bcf639",
+   "h2": ""
+  },
+  "9234ced195625a8b": {
+   "t": "Manchester United vs Brentford",
+   "l": "SKY SPORT PL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9234ced195625a8b",
+   "h2": ""
+  },
   "ba8b47ab": {
    "t": "Al Hazm vs Al Nassr FC Riyadh",
    "l": "Spanish",
@@ -35,7 +47,23 @@
     "42f72c025dd53039244adc13b7e31dad": "a7bd941a19f6dd14f3004a623a6ad3a1"
    },
    "title": "Manchester United vs Brentford - FUBO SPORTS HD"
+  },
+  "4a030cf7f8bcf639": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulwuyu4ai4/out/v1/05f1ef0f4a9b4bfc89ec0685d33786a6/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "6e88d1e31d904955f910a082d1aff122": "32aeb26c720d15a8d16ae8b488c2734a"
+   },
+   "title": "Manchester United vs Brentford - PEACOCK ENG"
+  },
+  "9234ced195625a8b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wnj8aqoogh/out/v1/b427d030aa6c40b1ab5acccc70497a2f/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+   },
+   "title": "Manchester United vs Brentford - SKY SPORT PL - AQ"
   }
  },
- "updated": "2026-11-28T14:58:40+00:00"
+ "updated": "2026-11-28T15:08:40+00:00"
 }
