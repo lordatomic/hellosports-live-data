@@ -42,6 +42,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9cebe5578be0f8bb",
    "h2": ""
   },
+  "7b083961561af1b5": {
+   "t": "Elche vs Atletico Madrid",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7b083961561af1b5",
+   "h2": ""
+  },
   "ba8b47ab": {
    "t": "Al Hazm vs Al Nassr FC Riyadh",
    "l": "Spanish",
@@ -97,7 +103,15 @@
     "1a5df53609ebc9857898c490f4724918": "77f62980d582ec541280796acf8b2d19"
    },
    "title": "Elche vs Atletico Madrid - PREMIER SPORTS - AQ"
+  },
+  "7b083961561af1b5": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "2c7b5426bb1b2d35b84d652350fb9657": "d66f5bf62b19bb7d3a3cb2eda943283c"
+   },
+   "title": "Elche vs Atletico Madrid - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-11-28T16:38:41+00:00"
+ "updated": "2026-11-28T17:34:41+00:00"
 }
