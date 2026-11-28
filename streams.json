@@ -6,6 +6,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=07c5d080c24dacda",
    "h2": ""
   },
+  "80c9b453dd203fbf": {
+   "t": "Manchester United vs Brentford",
+   "l": "FUBO SPORTS HD",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=80c9b453dd203fbf",
+   "h2": ""
+  },
   "ba8b47ab": {
    "t": "Al Hazm vs Al Nassr FC Riyadh",
    "l": "Spanish",
@@ -21,7 +27,15 @@
     "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
    },
    "title": "Manchester United vs Brentford - FUBO SPORTS - AQ"
+  },
+  "80c9b453dd203fbf": {
+   "manifest": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "42f72c025dd53039244adc13b7e31dad": "a7bd941a19f6dd14f3004a623a6ad3a1"
+   },
+   "title": "Manchester United vs Brentford - FUBO SPORTS HD"
   }
  },
- "updated": "2026-11-28T14:54:41+00:00"
+ "updated": "2026-11-28T14:58:40+00:00"
 }
