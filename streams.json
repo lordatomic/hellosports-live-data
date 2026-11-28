@@ -83,12 +83,6 @@
    "l": "DAZN SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7b083961561af1b5",
    "h2": ""
-  },
-  "ba8b47ab": {
-   "t": "Al Hazm vs Al Nassr FC Riyadh",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/90865415.m3u8",
-   "h2": ""
   }
  },
  "players": {
@@ -189,5 +183,5 @@
    "title": "Elche vs Atletico Madrid - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-11-28T19:45:04+00:00"
+ "updated": "2026-11-28T19:45:39+00:00"
 }
