@@ -36,6 +36,36 @@
    "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/08552895.m3u8",
    "h2": ""
   },
+  "1c6f2033c6c78dde": {
+   "t": "Real Madrid vs Alaves",
+   "l": "TSN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1c6f2033c6c78dde",
+   "h2": ""
+  },
+  "9926204cb859c8e0": {
+   "t": "Real Madrid vs Alaves",
+   "l": "beIN ENGLISH - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9926204cb859c8e0",
+   "h2": ""
+  },
+  "e8bf7f2c049bad23": {
+   "t": "Real Madrid vs Alaves",
+   "l": "FANCODE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=e8bf7f2c049bad23",
+   "h2": ""
+  },
+  "4f54c31d62fc4e79": {
+   "t": "Real Madrid vs Alaves",
+   "l": "D SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=4f54c31d62fc4e79",
+   "h2": ""
+  },
+  "7af6a0a3970160d6": {
+   "t": "Real Madrid vs Alaves",
+   "l": "CAZETV - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7af6a0a3970160d6",
+   "h2": ""
+  },
   "8eb756f3f3445c8f": {
    "t": "Elche vs Atletico Madrid",
    "l": "beIN SPORTS - AQ",
@@ -94,6 +124,46 @@
    },
    "title": "Manchester United vs Brentford - SKY SPORT PL - AQ"
   },
+  "1c6f2033c6c78dde": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
+   },
+   "title": "Real Madrid vs Alaves - TSN SPORTS - AQ"
+  },
+  "9926204cb859c8e0": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
+   },
+   "title": "Real Madrid vs Alaves - beIN ENGLISH - AQ"
+  },
+  "e8bf7f2c049bad23": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
+   },
+   "title": "Real Madrid vs Alaves - FANCODE - AQ"
+  },
+  "4f54c31d62fc4e79": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
+   },
+   "title": "Real Madrid vs Alaves - D SPORTS - AQ"
+  },
+  "7af6a0a3970160d6": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "34475edab991ad5e92548aebd710410a": "501b209cccd323ac00bf5ac15b406cb4"
+   },
+   "title": "Real Madrid vs Alaves - CAZETV - AQ"
+  },
   "8eb756f3f3445c8f": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -119,5 +189,5 @@
    "title": "Elche vs Atletico Madrid - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-11-28T19:35:47+00:00"
+ "updated": "2026-11-28T19:45:04+00:00"
 }
