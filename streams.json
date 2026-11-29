@@ -125,12 +125,6 @@
    "l": "DAZN SPORTS - AQ [Multi Audio]",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3d8a2b8bd782c147",
    "h2": ""
-  },
-  "9bbbb20ca1723d61": {
-   "t": "East Bengal vs Mohun Bagan",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9bbbb20ca1723d61",
-   "h2": ""
   }
  },
  "players": {
@@ -261,15 +255,7 @@
     "4a176ad0ebdbd0389a7be7c571e3aed9": "67a865b79a674d37bc895d3bf81692c3"
    },
    "title": "Deportivo A Coruña vs FC Barcelona - DAZN SPORTS - AQ [Multi Audio]"
-  },
-  "9bbbb20ca1723d61": {
-   "manifest": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "c734d22a121ac699c79ffb89776f60a3": "fb388870fb8cc69ad83155072a32adb2"
-   },
-   "title": "East Bengal vs Mohun Bagan - SONYLIV PPV - AQ"
   }
  },
- "updated": "2026-11-29T19:47:33+00:00"
+ "updated": "2026-11-29T21:30:13+00:00"
 }
