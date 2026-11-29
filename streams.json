@@ -159,10 +159,10 @@
  },
  "players": {
   "16718d41f5a4a23c": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd",
    "mimeType": "application/dash+xml",
    "clearKeys": {
-    "d23f7433798a652a7d4f6791d9e1036c": "4942eebd598b5727c5cc484cc62b52e8"
+    "332f62eb3cae824e98a4124da29a7d31": "d1698cda3d040f9051125a61745b596b"
    },
    "title": "Vitoria vs Santos - PlayZ TV LIVE"
   },
@@ -335,5 +335,5 @@
    "title": "East Bengal vs Mohun Bagan - SONYLIV PPV - AQ"
   }
  },
- "updated": "2026-11-29T19:00:13+00:00"
+ "updated": "2026-11-29T19:27:04+00:00"
 }
