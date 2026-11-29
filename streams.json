@@ -24,6 +24,18 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7c97ffd3f66c9367",
    "h2": ""
   },
+  "87af987534afee0b": {
+   "t": "Deportivo A Coruña vs FC Barcelona",
+   "l": "PREMIER SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=87af987534afee0b",
+   "h2": ""
+  },
+  "9a48604e5fde937b": {
+   "t": "Deportivo A Coruña vs FC Barcelona",
+   "l": "CAZETV BR - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9a48604e5fde937b",
+   "h2": ""
+  },
   "fa0ec1e2270fef9b": {
    "t": "Goa vs Kerala Blasters",
    "l": "SONYLIV PPV AQ",
@@ -76,6 +88,22 @@
    },
    "title": "Everton vs Liverpool - SKY SPORTS PL - AQ"
   },
+  "87af987534afee0b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
+   },
+   "title": "Deportivo A Coruña vs FC Barcelona - PREMIER SPORTS - AQ"
+  },
+  "9a48604e5fde937b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "34475edab991ad5e92548aebd710410a": "501b209cccd323ac00bf5ac15b406cb4"
+   },
+   "title": "Deportivo A Coruña vs FC Barcelona - CAZETV BR - AQ"
+  },
   "fa0ec1e2270fef9b": {
    "manifest": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -85,5 +113,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T11:36:45+00:00"
+ "updated": "2026-11-29T11:55:04+00:00"
 }
