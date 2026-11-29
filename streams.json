@@ -1,5 +1,17 @@
 {
  "streams": {
+  "e92e6669b799b68e": {
+   "t": "Sunderland vs Tottenham",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=e92e6669b799b68e",
+   "h2": ""
+  },
+  "3e889c097f9cb730": {
+   "t": "Sunderland vs Tottenham",
+   "l": "PEACOCK - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3e889c097f9cb730",
+   "h2": ""
+  },
   "b508c714b0dfb3ba": {
    "t": "Everton vs Liverpool",
    "l": "TNT SPORTS - AQ",
@@ -28,6 +40,24 @@
    "t": "Everton vs Liverpool",
    "l": "FUBO SPORTS HD",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=71631292463c0c43",
+   "h2": ""
+  },
+  "8fbefd2836911b49": {
+   "t": "Crystal Palace vs Hull City",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8fbefd2836911b49",
+   "h2": ""
+  },
+  "3d2c438a7348b747": {
+   "t": "Crystal Palace vs Hull City",
+   "l": "SKY SPORT PL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3d2c438a7348b747",
+   "h2": ""
+  },
+  "f2292ad4085678ab": {
+   "t": "Crystal Palace vs Hull City",
+   "l": "PEACOCK - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f2292ad4085678ab",
    "h2": ""
   },
   "3214bc9e414fdec5": {
@@ -86,6 +116,22 @@
   }
  },
  "players": {
+  "e92e6669b799b68e": {
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rsfrqo6oze/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "12eb4ea08a023716d98c9e818278856c": "c39a7fbd03854882fd43db018af6d816"
+   },
+   "title": "Sunderland vs Tottenham - FUBO SPORTS - AQ"
+  },
+  "3e889c097f9cb730": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpns1yvlrb/out/v1/9d085d12e0d543a7ac61f3952596b74b/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "97aa59e6533ccb9e0c845f89c7f62d5b": "7398f993c14ef74b98fd7e46dc9efcad"
+   },
+   "title": "Sunderland vs Tottenham - PEACOCK - AQ"
+  },
   "b508c714b0dfb3ba": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -125,6 +171,30 @@
     "42f72c025dd53039244adc13b7e31dad": "a7bd941a19f6dd14f3004a623a6ad3a1"
    },
    "title": "Everton vs Liverpool - FUBO SPORTS HD"
+  },
+  "8fbefd2836911b49": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbqncz9xze/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "7e83525522a6346a4392c36c23896eb7": "ffe137e70a698675b966154b284a891c"
+   },
+   "title": "Crystal Palace vs Hull City - FUBO SPORTS - AQ"
+  },
+  "3d2c438a7348b747": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "09d34ac8d64803c1f8b1bddada99d638": "752ab3efc7eb3601c8d3c6b5a89ffa39"
+   },
+   "title": "Crystal Palace vs Hull City - SKY SPORT PL - AQ"
+  },
+  "f2292ad4085678ab": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nsnhxbq1uc/out/v1/0a0eb7855e244ccf83c6966e0e066aaf/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "ca350e6b836165d6168545af7c80a6fd": "961cd9d7932f36763276000e63b97e61"
+   },
+   "title": "Crystal Palace vs Hull City - PEACOCK - AQ"
   },
   "3214bc9e414fdec5": {
    "manifest": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
@@ -183,5 +253,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T14:03:04+00:00"
+ "updated": "2026-11-29T14:19:04+00:00"
 }
