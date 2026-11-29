@@ -30,6 +30,24 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=71631292463c0c43",
    "h2": ""
   },
+  "3214bc9e414fdec5": {
+   "t": "Arsenal vs Manchester City",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3214bc9e414fdec5",
+   "h2": ""
+  },
+  "cc69a185929f2934": {
+   "t": "Arsenal vs Manchester City",
+   "l": "SKY TOP EVENT - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=cc69a185929f2934",
+   "h2": ""
+  },
+  "3010d359336e556d": {
+   "t": "Arsenal vs Manchester City",
+   "l": "SKY SPORT PL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3010d359336e556d",
+   "h2": ""
+  },
   "87af987534afee0b": {
    "t": "Deportivo A Coruña vs FC Barcelona",
    "l": "PREMIER SPORTS - AQ",
@@ -108,6 +126,30 @@
    },
    "title": "Everton vs Liverpool - FUBO SPORTS HD"
   },
+  "3214bc9e414fdec5": {
+   "manifest": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "42f72c025dd53039244adc13b7e31dad": "a7bd941a19f6dd14f3004a623a6ad3a1"
+   },
+   "title": "Arsenal vs Manchester City - FUBO SPORTS - AQ"
+  },
+  "cc69a185929f2934": {
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
+   },
+   "title": "Arsenal vs Manchester City - SKY TOP EVENT - AQ"
+  },
+  "3010d359336e556d": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+   },
+   "title": "Arsenal vs Manchester City - SKY SPORT PL - AQ"
+  },
   "87af987534afee0b": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -141,5 +183,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T13:59:04+00:00"
+ "updated": "2026-11-29T14:03:04+00:00"
 }
