@@ -59,24 +59,6 @@
    "l": "DAZN SPORTS - AQ [Multi Audio]",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7db03d6b75c3d493",
    "h2": ""
-  },
-  "8eb756f3f3445c8f": {
-   "t": "Elche vs Atletico Madrid",
-   "l": "beIN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8eb756f3f3445c8f",
-   "h2": ""
-  },
-  "9cebe5578be0f8bb": {
-   "t": "Elche vs Atletico Madrid",
-   "l": "PREMIER SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9cebe5578be0f8bb",
-   "h2": ""
-  },
-  "7b083961561af1b5": {
-   "t": "Elche vs Atletico Madrid",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7b083961561af1b5",
-   "h2": ""
   }
  },
  "players": {
@@ -143,31 +125,7 @@
     "f77dc77e68829af856efb7e25bca045e": "8dd9b4428e1e659b059133f9fe33c568"
    },
    "title": "Real Madrid vs Alaves - DAZN SPORTS - AQ [Multi Audio]"
-  },
-  "8eb756f3f3445c8f": {
-   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
-   },
-   "title": "Elche vs Atletico Madrid - beIN SPORTS - AQ"
-  },
-  "9cebe5578be0f8bb": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "1a5df53609ebc9857898c490f4724918": "77f62980d582ec541280796acf8b2d19"
-   },
-   "title": "Elche vs Atletico Madrid - PREMIER SPORTS - AQ"
-  },
-  "7b083961561af1b5": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "2c7b5426bb1b2d35b84d652350fb9657": "d66f5bf62b19bb7d3a3cb2eda943283c"
-   },
-   "title": "Elche vs Atletico Madrid - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-11-28T22:30:13+00:00"
+ "updated": "2026-11-29T01:00:10+00:00"
 }
