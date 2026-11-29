@@ -155,24 +155,6 @@
    "l": "SONYLIV PPV - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9bbbb20ca1723d61",
    "h2": ""
-  },
-  "fa0ec1e2270fef9b": {
-   "t": "Goa vs Kerala Blasters",
-   "l": "SONYLIV PPV AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=fa0ec1e2270fef9b",
-   "h2": ""
-  },
-  "a9cca70c": {
-   "t": "Goa vs Kerala Blasters",
-   "l": "English",
-   "h1": "https://www.youtube.com/embed/mqe2MK5Flw0?si=DfytSCFiQ92v_izq",
-   "h2": ""
-  },
-  "75c4c431": {
-   "t": "Goa vs Kerala Blasters",
-   "l": "Malayalam",
-   "h1": "https://malayalamsportssl4.pages.dev/?1090557249_MAL_auto",
-   "h2": ""
   }
  },
  "players": {
@@ -351,15 +333,7 @@
     "c734d22a121ac699c79ffb89776f60a3": "fb388870fb8cc69ad83155072a32adb2"
    },
    "title": "East Bengal vs Mohun Bagan - SONYLIV PPV - AQ"
-  },
-  "fa0ec1e2270fef9b": {
-   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "46cb20d99599065c0da8a3b5c348fd70": "4bf6a8b32a21aa8b5904178aeafd9dee"
-   },
-   "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T18:13:06+00:00"
+ "updated": "2026-11-29T19:00:13+00:00"
 }
