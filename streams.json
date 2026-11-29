@@ -1,5 +1,11 @@
 {
  "streams": {
+  "16718d41f5a4a23c": {
+   "t": "Vitoria vs Santos",
+   "l": "PlayZ TV LIVE",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=16718d41f5a4a23c",
+   "h2": ""
+  },
   "e92e6669b799b68e": {
    "t": "Sunderland vs Tottenham",
    "l": "FUBO SPORTS - AQ",
@@ -170,6 +176,14 @@
   }
  },
  "players": {
+  "16718d41f5a4a23c": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "d23f7433798a652a7d4f6791d9e1036c": "4942eebd598b5727c5cc484cc62b52e8"
+   },
+   "title": "Vitoria vs Santos - PlayZ TV LIVE"
+  },
   "e92e6669b799b68e": {
    "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rsfrqo6oze/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -347,5 +361,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T17:20:38+00:00"
+ "updated": "2026-11-29T18:13:06+00:00"
 }
