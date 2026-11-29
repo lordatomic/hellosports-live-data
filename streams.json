@@ -90,6 +90,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=32d8fbaa4e4851df",
    "h2": ""
   },
+  "36cc6b3fdc5b7c0f": {
+   "t": "Arsenal vs Manchester City",
+   "l": "STAN SPORTS AQ [AUS IP]",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=36cc6b3fdc5b7c0f",
+   "h2": ""
+  },
   "87af987534afee0b": {
    "t": "Deportivo A Coruña vs FC Barcelona",
    "l": "PREMIER SPORTS - AQ",
@@ -270,6 +276,14 @@
    },
    "title": "Arsenal vs Manchester City - FUBO SPORTS HD"
   },
+  "36cc6b3fdc5b7c0f": {
+   "manifest": "https://fastlylive.stan.video/out/v1/live/live-8454037C/CENCxHD/timeline.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "213ee47e23cf38e98f5412297d3c14ee": "56dd92ba71dbe026b564c67901b58006"
+   },
+   "title": "Arsenal vs Manchester City - STAN SPORTS AQ [AUS IP]"
+  },
   "87af987534afee0b": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -327,5 +341,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T16:39:04+00:00"
+ "updated": "2026-11-29T17:03:05+00:00"
 }
