@@ -1,5 +1,21 @@
 {
- "streams": {},
- "players": {},
- "updated": "2026-11-29T03:30:10+00:00"
+ "streams": {
+  "b508c714b0dfb3ba": {
+   "t": "Everton vs Liverpool",
+   "l": "TNT SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b508c714b0dfb3ba",
+   "h2": ""
+  }
+ },
+ "players": {
+  "b508c714b0dfb3ba": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+   },
+   "title": "Everton vs Liverpool - TNT SPORTS - AQ"
+  }
+ },
+ "updated": "2026-11-29T05:09:03+00:00"
 }
