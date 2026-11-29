@@ -42,6 +42,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9a48604e5fde937b",
    "h2": ""
   },
+  "9bbbb20ca1723d61": {
+   "t": "East Bengal vs Mohun Bagan",
+   "l": "SONYLIV PPV - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9bbbb20ca1723d61",
+   "h2": ""
+  },
   "fa0ec1e2270fef9b": {
    "t": "Goa vs Kerala Blasters",
    "l": "SONYLIV PPV AQ",
@@ -118,6 +124,14 @@
    },
    "title": "Deportivo A Coruña vs FC Barcelona - CAZETV BR - AQ"
   },
+  "9bbbb20ca1723d61": {
+   "manifest": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "c734d22a121ac699c79ffb89776f60a3": "fb388870fb8cc69ad83155072a32adb2"
+   },
+   "title": "East Bengal vs Mohun Bagan - SONYLIV PPV - AQ"
+  },
   "fa0ec1e2270fef9b": {
    "manifest": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -127,5 +141,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T12:13:04+00:00"
+ "updated": "2026-11-29T13:59:04+00:00"
 }
