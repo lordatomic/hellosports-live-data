@@ -12,18 +12,6 @@
    "h1": "https://zac11.superabbit77hd.xyz/football/brazilian-serie-a-4323308/vitria--ba-vs-santos-fc%E2%80%94sp.html?icg=QkQ",
    "h2": ""
   },
-  "e92e6669b799b68e": {
-   "t": "Sunderland vs Tottenham",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=e92e6669b799b68e",
-   "h2": ""
-  },
-  "3e889c097f9cb730": {
-   "t": "Sunderland vs Tottenham",
-   "l": "PEACOCK - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3e889c097f9cb730",
-   "h2": ""
-  },
   "8fbefd2836911b49": {
    "t": "Crystal Palace vs Hull City",
    "l": "FUBO SPORTS - AQ",
@@ -136,22 +124,6 @@
    },
    "title": "Vitoria vs Santos - PlayZ TV LIVE"
   },
-  "e92e6669b799b68e": {
-   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rsfrqo6oze/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "12eb4ea08a023716d98c9e818278856c": "c39a7fbd03854882fd43db018af6d816"
-   },
-   "title": "Sunderland vs Tottenham - FUBO SPORTS - AQ"
-  },
-  "3e889c097f9cb730": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpns1yvlrb/out/v1/9d085d12e0d543a7ac61f3952596b74b/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "97aa59e6533ccb9e0c845f89c7f62d5b": "7398f993c14ef74b98fd7e46dc9efcad"
-   },
-   "title": "Sunderland vs Tottenham - PEACOCK - AQ"
-  },
   "8fbefd2836911b49": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbqncz9xze/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -257,5 +229,5 @@
    "title": "Deportivo A Coruña vs FC Barcelona - DAZN SPORTS - AQ [Multi Audio]"
   }
  },
- "updated": "2026-11-29T21:30:13+00:00"
+ "updated": "2026-11-29T21:35:10+00:00"
 }
