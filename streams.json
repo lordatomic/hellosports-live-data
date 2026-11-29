@@ -102,6 +102,18 @@
    "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/07428422.m3u8",
    "h2": ""
   },
+  "9c3fbd58a1bf96b7": {
+   "t": "Deportivo A Coruña vs FC Barcelona",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9c3fbd58a1bf96b7",
+   "h2": ""
+  },
+  "413bc98124115214": {
+   "t": "Deportivo A Coruña vs FC Barcelona",
+   "l": "D SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=413bc98124115214",
+   "h2": ""
+  },
   "9bbbb20ca1723d61": {
    "t": "East Bengal vs Mohun Bagan",
    "l": "SONYLIV PPV - AQ",
@@ -248,6 +260,22 @@
    },
    "title": "Deportivo A Coruña vs FC Barcelona - CAZETV BR - AQ"
   },
+  "9c3fbd58a1bf96b7": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zkvbddmc8u/out/v1/507255da124c470cb60bb56e2c72aa68/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "4a176ad0ebdbd0389a7be7c571e3aed9": "67a865b79a674d37bc895d3bf81692c3"
+   },
+   "title": "Deportivo A Coruña vs FC Barcelona - DAZN SPORTS - AQ"
+  },
+  "413bc98124115214": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
+   },
+   "title": "Deportivo A Coruña vs FC Barcelona - D SPORTS - AQ"
+  },
   "9bbbb20ca1723d61": {
    "manifest": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -265,5 +293,5 @@
    "title": "Goa vs Kerala Blasters - SONYLIV PPV AQ"
   }
  },
- "updated": "2026-11-29T14:55:00+00:00"
+ "updated": "2026-11-29T15:13:05+00:00"
 }
