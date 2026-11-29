@@ -12,24 +12,6 @@
    "h1": "https://zac11.superabbit77hd.xyz/football/brazilian-serie-a-4323308/vitria--ba-vs-santos-fc%E2%80%94sp.html?icg=QkQ",
    "h2": ""
   },
-  "8fbefd2836911b49": {
-   "t": "Crystal Palace vs Hull City",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8fbefd2836911b49",
-   "h2": ""
-  },
-  "3d2c438a7348b747": {
-   "t": "Crystal Palace vs Hull City",
-   "l": "SKY SPORT PL - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3d2c438a7348b747",
-   "h2": ""
-  },
-  "f2292ad4085678ab": {
-   "t": "Crystal Palace vs Hull City",
-   "l": "PEACOCK - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f2292ad4085678ab",
-   "h2": ""
-  },
   "3214bc9e414fdec5": {
    "t": "Arsenal vs Manchester City",
    "l": "FUBO SPORTS - AQ",
@@ -124,30 +106,6 @@
    },
    "title": "Vitoria vs Santos - PlayZ TV LIVE"
   },
-  "8fbefd2836911b49": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbqncz9xze/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "7e83525522a6346a4392c36c23896eb7": "ffe137e70a698675b966154b284a891c"
-   },
-   "title": "Crystal Palace vs Hull City - FUBO SPORTS - AQ"
-  },
-  "3d2c438a7348b747": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "09d34ac8d64803c1f8b1bddada99d638": "752ab3efc7eb3601c8d3c6b5a89ffa39"
-   },
-   "title": "Crystal Palace vs Hull City - SKY SPORT PL - AQ"
-  },
-  "f2292ad4085678ab": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nsnhxbq1uc/out/v1/0a0eb7855e244ccf83c6966e0e066aaf/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "ca350e6b836165d6168545af7c80a6fd": "961cd9d7932f36763276000e63b97e61"
-   },
-   "title": "Crystal Palace vs Hull City - PEACOCK - AQ"
-  },
   "3214bc9e414fdec5": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -229,5 +187,5 @@
    "title": "Deportivo A Coruña vs FC Barcelona - DAZN SPORTS - AQ [Multi Audio]"
   }
  },
- "updated": "2026-11-29T21:35:10+00:00"
+ "updated": "2026-11-29T21:35:47+00:00"
 }
