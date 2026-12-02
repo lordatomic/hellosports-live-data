@@ -35,6 +35,24 @@
    "l": "D Sports ES - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9721d493a1271cac",
    "h2": ""
+  },
+  "4a1b5058b7d3bf05": {
+   "t": "Real Sociedad vs Real Madrid",
+   "l": "FANCODE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=4a1b5058b7d3bf05",
+   "h2": ""
+  },
+  "f12dedc2f335510d": {
+   "t": "Real Sociedad vs Real Madrid",
+   "l": "CAZE TV BR - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f12dedc2f335510d",
+   "h2": ""
+  },
+  "02d72d4c83383a4b": {
+   "t": "Real Sociedad vs Real Madrid",
+   "l": "FANCODE SD",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=02d72d4c83383a4b",
+   "h2": ""
   }
  },
  "players": {
@@ -85,7 +103,31 @@
     "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
    },
    "title": "Real Sociedad vs Real Madrid - D Sports ES - AQ"
+  },
+  "4a1b5058b7d3bf05": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
+   },
+   "title": "Real Sociedad vs Real Madrid - FANCODE - AQ"
+  },
+  "f12dedc2f335510d": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "34475edab991ad5e92548aebd710410a": "501b209cccd323ac00bf5ac15b406cb4"
+   },
+   "title": "Real Sociedad vs Real Madrid - CAZE TV BR - AQ"
+  },
+  "02d72d4c83383a4b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "286eb7dc538143790fa9913639531920": "e3f5cb08d14d9e9c08438c673819540f"
+   },
+   "title": "Real Sociedad vs Real Madrid - FANCODE SD"
   }
  },
- "updated": "2026-12-02T12:23:04+00:00"
+ "updated": "2026-12-02T17:53:04+00:00"
 }
