@@ -12,6 +12,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b46d7ca8bbb9e68e",
    "h2": ""
   },
+  "3513121d7d84bde0": {
+   "t": "FC Barcelona vs Atletico Madrid",
+   "l": "BeIN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3513121d7d84bde0",
+   "h2": ""
+  },
   "80722e6063f52776": {
    "t": "Real Sociedad vs Real Madrid",
    "l": "beIN SPORTS - AQ",
@@ -48,6 +54,14 @@
    },
    "title": "FC Barcelona vs Atletico Madrid - D Sports ES - AQ"
   },
+  "3513121d7d84bde0": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
+   },
+   "title": "FC Barcelona vs Atletico Madrid - BeIN SPORTS - AQ"
+  },
   "80722e6063f52776": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -73,5 +87,5 @@
    "title": "Real Sociedad vs Real Madrid - D Sports ES - AQ"
   }
  },
- "updated": "2026-12-02T12:11:04+00:00"
+ "updated": "2026-12-02T12:23:04+00:00"
 }
