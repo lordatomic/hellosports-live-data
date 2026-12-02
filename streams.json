@@ -65,6 +65,18 @@
    "l": "Spanish",
    "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
    "h2": ""
+  },
+  "9abf87807566a266": {
+   "t": "Real Sociedad vs Real Madrid",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9abf87807566a266",
+   "h2": ""
+  },
+  "8eb63243fe041c55": {
+   "t": "Real Sociedad vs Real Madrid",
+   "l": "DAZN DE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8eb63243fe041c55",
+   "h2": ""
   }
  },
  "players": {
@@ -139,7 +151,23 @@
     "286eb7dc538143790fa9913639531920": "e3f5cb08d14d9e9c08438c673819540f"
    },
    "title": "Real Sociedad vs Real Madrid - FANCODE SD"
+  },
+  "9abf87807566a266": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjsfh99fjo/out/v1/b0eb159da87c43efa9bb09b45e461484/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "4376eb0b52ba022f96bd6c3bebcc1e8b": "a2936d3e8a097dbb2dce85f208b762fc"
+   },
+   "title": "Real Sociedad vs Real Madrid - DAZN SPORTS - AQ"
+  },
+  "8eb63243fe041c55": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/78eqqmxxte/out/v1/436e3bf74d8849b8bd32c973272dfbcc/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "aee4d7d2a951a57bdb73de48b6d1574c": "c0c772a0aca7d152e0aa0208d124b0c2"
+   },
+   "title": "Real Sociedad vs Real Madrid - DAZN DE - AQ"
   }
  },
- "updated": "2026-12-02T17:58:41+00:00"
+ "updated": "2026-12-02T17:59:04+00:00"
 }
