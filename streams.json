@@ -47,6 +47,12 @@
    "l": "FANCODE - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=6627fbe8817e4e1f",
    "h2": ""
+  },
+  "41537e92": {
+   "t": "FC Barcelona vs Celta Vigo",
+   "l": "Arabic",
+   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4750768&key=9f39972b67d6ce22189507d008acwc26",
+   "h2": ""
   }
  },
  "players": {
@@ -107,5 +113,5 @@
    "title": "FC Barcelona vs Celta Vigo - FANCODE - AQ"
   }
  },
- "updated": "2026-12-05T19:32:03+00:00"
+ "updated": "2026-12-05T19:35:00+00:00"
 }
