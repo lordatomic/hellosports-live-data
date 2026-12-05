@@ -29,6 +29,18 @@
    "l": "Arabic",
    "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4741968&key=9f39972b67d6ce22189507d008acwc26",
    "h2": ""
+  },
+  "d9e278116af8b4a7": {
+   "t": "Chelsea vs Liverpool",
+   "l": "STAN SPORTS AQ (AUS)",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=d9e278116af8b4a7",
+   "h2": ""
+  },
+  "25f604bf98ff1837": {
+   "t": "Chelsea vs Liverpool",
+   "l": "STAN SPORTS 4K (AUS)",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=25f604bf98ff1837",
+   "h2": ""
   }
  },
  "players": {
@@ -63,7 +75,23 @@
    },
    "mimeType": "application/dash+xml",
    "title": "Chelsea vs Liverpool - FUBO SPORTS - AQ"
+  },
+  "d9e278116af8b4a7": {
+   "manifest": "https://awslive.stan.video/out/v1/live/live-8557288B/CENCxHD/timeline.mpd",
+   "clearKeys": {
+    "3837eec14cf2344b9b2eb5aaee5496a8": "088034e3bafd7173e0e70e5aa8c44434"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Chelsea vs Liverpool - STAN SPORTS AQ (AUS)"
+  },
+  "25f604bf98ff1837": {
+   "manifest": "https://akalive.stan.video/out/v1/live/live-8557289B/CENCxHD/timeline.mpd",
+   "clearKeys": {
+    "3e9dcaeac4043afa9e9af3aef5410460": "d807fda9050594286e1e970087f8093a"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Chelsea vs Liverpool - STAN SPORTS 4K (AUS)"
   }
  },
- "updated": "2026-12-05T12:43:23+00:00"
+ "updated": "2026-12-05T13:34:03+00:00"
 }
