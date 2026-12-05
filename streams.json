@@ -41,6 +41,12 @@
    "l": "CAZETV BR - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=691342d447861e31",
    "h2": ""
+  },
+  "6627fbe8817e4e1f": {
+   "t": "FC Barcelona vs Celta Vigo",
+   "l": "FANCODE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=6627fbe8817e4e1f",
+   "h2": ""
   }
  },
  "players": {
@@ -91,7 +97,15 @@
    },
    "mimeType": "application/dash+xml",
    "title": "FC Barcelona vs Celta Vigo - CAZETV BR - AQ"
+  },
+  "6627fbe8817e4e1f": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+   "clearKeys": {
+    "59410808ba6e9198106152d447b84b3b": "06cdafdbc983147a5e19f6f3fac21e47"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "FC Barcelona vs Celta Vigo - FANCODE - AQ"
   }
  },
- "updated": "2026-12-05T19:30:09+00:00"
+ "updated": "2026-12-05T19:32:03+00:00"
 }
