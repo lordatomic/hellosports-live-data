@@ -89,6 +89,12 @@
    "l": "DAZN SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9feeaa994dc1a2bd",
    "h2": ""
+  },
+  "1da2eea8160ff117": {
+   "t": "FC Barcelona vs Celta Vigo",
+   "l": "DAZN SPORTS - AQ {Multi Audio}",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1da2eea8160ff117",
+   "h2": ""
   }
  },
  "players": {
@@ -171,7 +177,15 @@
    },
    "mimeType": "application/dash+xml",
    "title": "FC Barcelona vs Celta Vigo - DAZN SPORTS - AQ"
+  },
+  "1da2eea8160ff117": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xgqkufxwxf/out/v1/1b2dbf7f19354f5195f7d2b7b9ecee8d/cenc.mpd",
+   "clearKeys": {
+    "fdbe0ec9a888ee45c1f09aa879b482f1": "375c0d322ecac293c3047cf693600c3f"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "FC Barcelona vs Celta Vigo - DAZN SPORTS - AQ {Multi Audio}"
   }
  },
- "updated": "2026-12-05T20:04:03+00:00"
+ "updated": "2026-12-05T20:08:03+00:00"
 }
