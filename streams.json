@@ -36,6 +36,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b5fb9d0d37620448",
    "h2": ""
   },
+  "691342d447861e31": {
+   "t": "FC Barcelona vs Celta Vigo",
+   "l": "CAZETV BR - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=691342d447861e31",
+   "h2": ""
+  },
   "afaf5bf2": {
    "t": "Malappuram FC vs Forca Kochi",
    "l": "English",
@@ -89,7 +95,15 @@
    },
    "mimeType": "application/dash+xml",
    "title": "FC Barcelona vs Celta Vigo - D Sports ES - AQ"
+  },
+  "691342d447861e31": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+   "clearKeys": {
+    "34475edab991ad5e92548aebd710410a": "501b209cccd323ac00bf5ac15b406cb4"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "FC Barcelona vs Celta Vigo - CAZETV BR - AQ"
   }
  },
- "updated": "2026-12-05T18:00:08+00:00"
+ "updated": "2026-12-05T18:20:03+00:00"
 }
