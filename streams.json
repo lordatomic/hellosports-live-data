@@ -1,35 +1,5 @@
 {
  "streams": {
-  "b557d6de60e69f32": {
-   "t": "Manchester United vs Coventry",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b557d6de60e69f32",
-   "h2": ""
-  },
-  "00f3ad06": {
-   "t": "Manchester United vs Coventry",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4741965&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
-  },
-  "7a7210333928e40c": {
-   "t": "Manchester United vs Coventry",
-   "l": "PEACOCK - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7a7210333928e40c",
-   "h2": ""
-  },
-  "b12bc461": {
-   "t": "Manchester United vs Coventry",
-   "l": "Arabic 2",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4741969&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
-  },
-  "80c81d35": {
-   "t": "Manchester United vs Coventry",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/08552895.m3u8",
-   "h2": ""
-  },
   "4f7d7cdec01e94f9": {
    "t": "Brentford vs Manchester City",
    "l": "SKY SPORT PL - AQ",
@@ -98,22 +68,6 @@
   }
  },
  "players": {
-  "b557d6de60e69f32": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
-   "clearKeys": {
-    "c7593e2a78e379030973d6199724c6bf": "32e4ccddcf01812668eca075f7cc2aab"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Manchester United vs Coventry - FUBO SPORTS - AQ"
-  },
-  "7a7210333928e40c": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd",
-   "clearKeys": {
-    "821d9f67965b36b2cdd155b93a437aa5": "dd691eaa2303c32645f49233fec00fdc"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Manchester United vs Coventry - PEACOCK - AQ"
-  },
   "4f7d7cdec01e94f9": {
    "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
    "clearKeys": {
@@ -187,5 +141,5 @@
    "title": "FC Barcelona vs Celta Vigo - DAZN SPORTS - AQ {Multi Audio}"
   }
  },
- "updated": "2026-12-05T20:28:03+00:00"
+ "updated": "2026-12-05T20:30:08+00:00"
 }
