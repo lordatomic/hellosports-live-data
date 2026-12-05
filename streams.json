@@ -11,6 +11,18 @@
    "l": "SKY SPORT PL - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=06b9d2e99cf4b207",
    "h2": ""
+  },
+  "76d6822c5cee20e1": {
+   "t": "Chelsea vs Liverpool",
+   "l": "PEACOCK - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=76d6822c5cee20e1",
+   "h2": ""
+  },
+  "a0d498b2ae54c899": {
+   "t": "Chelsea vs Liverpool",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=a0d498b2ae54c899",
+   "h2": ""
   }
  },
  "players": {
@@ -29,7 +41,23 @@
    },
    "mimeType": "application/dash+xml",
    "title": "Chelsea vs Liverpool - SKY SPORT PL - AQ"
+  },
+  "76d6822c5cee20e1": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxy62vsgiv/out/v1/84f141cec30544969a9a6d48287dac42/cenc.mpd",
+   "clearKeys": {
+    "b5189defeb8f39dc0caa3bf1265db45d": "e729832670f2e3ae8f930c45aceba3e3"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Chelsea vs Liverpool - PEACOCK - AQ"
+  },
+  "a0d498b2ae54c899": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+   "clearKeys": {
+    "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Chelsea vs Liverpool - FUBO SPORTS - AQ"
   }
  },
- "updated": "2026-12-05T12:04:05+00:00"
+ "updated": "2026-12-05T12:40:03+00:00"
 }
