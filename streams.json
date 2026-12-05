@@ -42,6 +42,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=25f604bf98ff1837",
    "h2": ""
   },
+  "b557d6de60e69f32": {
+   "t": "Manchester United vs Coventry",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b557d6de60e69f32",
+   "h2": ""
+  },
   "afaf5bf2": {
    "t": "Malappuram FC vs Forca Kochi",
    "l": "English",
@@ -97,7 +103,15 @@
    },
    "mimeType": "application/dash+xml",
    "title": "Chelsea vs Liverpool - STAN SPORTS 4K (AUS)"
+  },
+  "b557d6de60e69f32": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+   "clearKeys": {
+    "c7593e2a78e379030973d6199724c6bf": "32e4ccddcf01812668eca075f7cc2aab"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Manchester United vs Coventry - FUBO SPORTS - AQ"
   }
  },
- "updated": "2026-12-05T14:00:21+00:00"
+ "updated": "2026-12-05T14:58:02+00:00"
 }
