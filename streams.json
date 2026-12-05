@@ -36,6 +36,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=4f7d7cdec01e94f9",
    "h2": ""
   },
+  "4fadd8d91078d93c": {
+   "t": "Brentford vs Manchester City",
+   "l": "PEACOCK - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=4fadd8d91078d93c",
+   "h2": ""
+  },
   "cb485b46c3127a82": {
    "t": "FC Barcelona vs Celta Vigo",
    "l": "beIN SPORTS EN - AQ",
@@ -104,6 +110,14 @@
    "mimeType": "application/dash+xml",
    "title": "Brentford vs Manchester City - SKY SPORT PL - AQ"
   },
+  "4fadd8d91078d93c": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rvynvvk02/out/v1/01c0d2ffc18c4bd5ad75a111fcca9a94/cenc.mpd",
+   "clearKeys": {
+    "c2231fb75cfac299d2d490465c4c6a71": "93c88285e483920efe389e09a1e17469"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Brentford vs Manchester City - PEACOCK - AQ"
+  },
   "cb485b46c3127a82": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
    "clearKeys": {
@@ -145,5 +159,5 @@
    "title": "FC Barcelona vs Celta Vigo - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-05T19:48:03+00:00"
+ "updated": "2026-12-05T19:52:02+00:00"
 }
