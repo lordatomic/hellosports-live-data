@@ -1,5 +1,11 @@
 {
  "streams": {
+  "22ebfecbb117bdf6": {
+   "t": "Kerala Blasters vs Churchill Brothers",
+   "l": "SONYLIV PPV - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=22ebfecbb117bdf6",
+   "h2": ""
+  },
   "b8be831aa8615ef7": {
    "t": "Tottenham vs Arsenal",
    "l": "SKY SPORT PL - AQ",
@@ -20,6 +26,14 @@
   }
  },
  "players": {
+  "22ebfecbb117bdf6": {
+   "manifest": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd",
+   "clearKeys": {
+    "b5642db06684d63312549575a1cf5b3b": "afa30d2c0ddb2603c6bd3be9669667b2"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Kerala Blasters vs Churchill Brothers - SONYLIV PPV - AQ"
+  },
   "b8be831aa8615ef7": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
    "clearKeys": {
@@ -45,5 +59,5 @@
    "title": "Atletico Madrid vs Real Betis - D Sports ES - AQ"
   }
  },
- "updated": "2026-12-06T10:47:49+00:00"
+ "updated": "2026-12-06T11:23:51+00:00"
 }
