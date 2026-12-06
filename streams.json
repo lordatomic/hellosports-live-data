@@ -30,6 +30,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b8be831aa8615ef7",
    "h2": ""
   },
+  "68e3f186040cde9d": {
+   "t": "Tottenham vs Arsenal",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=68e3f186040cde9d",
+   "h2": ""
+  },
   "8a9e79dcb4a97911": {
    "t": "Atletico Madrid vs Real Betis",
    "l": "PREMIER SPORTS - AQ",
@@ -78,6 +84,14 @@
    "mimeType": "application/dash+xml",
    "title": "Tottenham vs Arsenal - SKY SPORT PL - AQ"
   },
+  "68e3f186040cde9d": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+   "clearKeys": {
+    "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Tottenham vs Arsenal - FUBO SPORTS - AQ"
+  },
   "8a9e79dcb4a97911": {
    "manifest": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
    "clearKeys": {
@@ -95,5 +109,5 @@
    "title": "Atletico Madrid vs Real Betis - D Sports ES - AQ"
   }
  },
- "updated": "2026-12-06T14:57:33+00:00"
+ "updated": "2026-12-06T16:34:10+00:00"
 }
