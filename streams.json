@@ -1,5 +1,35 @@
 {
- "streams": {},
- "players": {},
- "updated": "2026-12-06T05:28:43+00:00"
+ "streams": {
+  "8a9e79dcb4a97911": {
+   "t": "Atletico Madrid vs Real Betis",
+   "l": "PREMIER SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8a9e79dcb4a97911",
+   "h2": ""
+  },
+  "ae0d3258cd78bc6b": {
+   "t": "Atletico Madrid vs Real Betis",
+   "l": "D Sports ES - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=ae0d3258cd78bc6b",
+   "h2": ""
+  }
+ },
+ "players": {
+  "8a9e79dcb4a97911": {
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+   "clearKeys": {
+    "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Atletico Madrid vs Real Betis - PREMIER SPORTS - AQ"
+  },
+  "ae0d3258cd78bc6b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+   "clearKeys": {
+    "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Atletico Madrid vs Real Betis - D Sports ES - AQ"
+  }
+ },
+ "updated": "2026-12-06T10:43:48+00:00"
 }
