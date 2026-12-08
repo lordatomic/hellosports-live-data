@@ -11,8 +11,23 @@
    "l": "Spanish",
    "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
    "h2": ""
+  },
+  "c86cf1f28eb141f7": {
+   "t": "Al Gharafa vs Al Nassr FC Riyadh",
+   "l": "FANCODE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=c86cf1f28eb141f7",
+   "h2": ""
   }
  },
- "players": {},
- "updated": "2026-12-08T15:50:24+00:00"
+ "players": {
+  "c86cf1f28eb141f7": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+   "clearKeys": {
+    "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Al Gharafa vs Al Nassr FC Riyadh - FANCODE - AQ"
+  }
+ },
+ "updated": "2026-12-08T16:57:33+00:00"
 }
