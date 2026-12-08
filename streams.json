@@ -78,6 +78,12 @@
    "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
    "h2": ""
   },
+  "57152b29f4a4fe76": {
+   "t": "FC Barcelona vs Manchester City",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=57152b29f4a4fe76",
+   "h2": ""
+  },
   "c114d073": {
    "t": "Al Gharafa vs Al Nassr FC Riyadh",
    "l": "Arabic",
@@ -214,6 +220,14 @@
    },
    "title": "FC Barcelona vs Manchester City - DAZN DE - AQ"
   },
+  "57152b29f4a4fe76": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xcrw1txlod/out/v1/894996399d624e939cc923e162848e51/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "dce4a7ff89426ac381484cee47d2ac42": "981659f41fbf0c606d76c8a336d99f74"
+   },
+   "title": "FC Barcelona vs Manchester City - DAZN SPORTS - AQ"
+  },
   "c86cf1f28eb141f7": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -255,5 +269,5 @@
    "title": "Aston Villa vs PSG - DAZN DE - AQ"
   }
  },
- "updated": "2026-12-08T19:58:35+00:00"
+ "updated": "2026-12-08T20:02:49+00:00"
 }
