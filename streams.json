@@ -114,24 +114,6 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=989b5713255813c1",
    "h2": ""
   },
-  "c114d073": {
-   "t": "Al Gharafa vs Al Nassr FC Riyadh",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4818351&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8"
-  },
-  "25329cf2": {
-   "t": "Al Gharafa vs Al Nassr FC Riyadh",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
-   "h2": ""
-  },
-  "c86cf1f28eb141f7": {
-   "t": "Al Gharafa vs Al Nassr FC Riyadh",
-   "l": "FANCODE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=c86cf1f28eb141f7",
-   "h2": ""
-  },
   "b059a5d683f62012": {
    "t": "Aston Villa vs PSG",
    "l": "PARAMOUNT+ - AQ",
@@ -304,14 +286,6 @@
    },
    "title": "FC Barcelona vs Manchester City - VIX SPANISH - AQ"
   },
-  "c86cf1f28eb141f7": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
-   },
-   "title": "Al Gharafa vs Al Nassr FC Riyadh - FANCODE - AQ"
-  },
   "b059a5d683f62012": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eg0zsho8ni/out/v1/9c3ffc9b630b49f1b5b53be42d15325d/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -353,5 +327,5 @@
    "title": "Aston Villa vs PSG - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-08T20:12:50+00:00"
+ "updated": "2026-12-08T22:30:57+00:00"
 }
