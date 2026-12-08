@@ -17,6 +17,12 @@
    "l": "FANCODE - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=c86cf1f28eb141f7",
    "h2": ""
+  },
+  "3d956e6471e07ce7": {
+   "t": "Manchester United vs RB Leipzig",
+   "l": "TNT SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3d956e6471e07ce7",
+   "h2": ""
   }
  },
  "players": {
@@ -27,7 +33,15 @@
    },
    "mimeType": "application/dash+xml",
    "title": "Al Gharafa vs Al Nassr FC Riyadh - FANCODE - AQ"
+  },
+  "3d956e6471e07ce7": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+   "clearKeys": {
+    "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
+   },
+   "mimeType": "application/dash+xml",
+   "title": "Manchester United vs RB Leipzig - TNT SPORTS - AQ"
   }
  },
- "updated": "2026-12-08T16:57:33+00:00"
+ "updated": "2026-12-08T18:17:33+00:00"
 }
