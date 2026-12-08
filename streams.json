@@ -1,113 +1,18 @@
 {
  "streams": {
-  "22ebfecbb117bdf6": {
-   "t": "Kerala Blasters vs Churchill Brothers",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=22ebfecbb117bdf6",
-   "h2": ""
-  },
-  "1fdaae5b": {
-   "t": "Kerala Blasters vs Churchill Brothers",
-   "l": "English",
-   "h1": "https://www.youtube.com/embed/dQ6H61GRvTI?si=SnEOWfcdDi1oqz5_",
-   "h2": ""
-  },
-  "b3fded46": {
-   "t": "Athletic Bilbao vs Real Madrid",
+  "c114d073": {
+   "t": "Al Gharafa vs Al Nassr FC Riyadh",
    "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4750770&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
+   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4818351&key=9f39972b67d6ce22189507d008acwc26",
+   "h2": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8"
   },
-  "ed39c4c2": {
-   "t": "Athletic Bilbao vs Real Madrid",
+  "25329cf2": {
+   "t": "Al Gharafa vs Al Nassr FC Riyadh",
    "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/78905744.m3u8",
-   "h2": ""
-  },
-  "b8be831aa8615ef7": {
-   "t": "Tottenham vs Arsenal",
-   "l": "SKY SPORT PL - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b8be831aa8615ef7",
-   "h2": ""
-  },
-  "68e3f186040cde9d": {
-   "t": "Tottenham vs Arsenal",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=68e3f186040cde9d",
-   "h2": ""
-  },
-  "8a9e79dcb4a97911": {
-   "t": "Atletico Madrid vs Real Betis",
-   "l": "PREMIER SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8a9e79dcb4a97911",
-   "h2": ""
-  },
-  "ae0d3258cd78bc6b": {
-   "t": "Atletico Madrid vs Real Betis",
-   "l": "D Sports ES - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=ae0d3258cd78bc6b",
-   "h2": ""
-  },
-  "016e2de0": {
-   "t": "Atletico Madrid vs Real Betis",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4750770&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
-  },
-  "01afa730": {
-   "t": "Atletico Madrid vs Real Betis",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/78905744.m3u8",
-   "h2": ""
-  },
-  "ade1bef4": {
-   "t": "CFC vs TKFC",
-   "l": "English",
-   "h1": "https://www.zee5.com/sports/games/live-streaming/0-6-4z51083964/cfc-vs-tkfc/0-1-6z51084011",
+   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
    "h2": ""
   }
  },
- "players": {
-  "22ebfecbb117bdf6": {
-   "manifest": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd",
-   "clearKeys": {
-    "b5642db06684d63312549575a1cf5b3b": "afa30d2c0ddb2603c6bd3be9669667b2"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Kerala Blasters vs Churchill Brothers - SONYLIV PPV - AQ"
-  },
-  "b8be831aa8615ef7": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-   "clearKeys": {
-    "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Tottenham vs Arsenal - SKY SPORT PL - AQ"
-  },
-  "68e3f186040cde9d": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-   "clearKeys": {
-    "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Tottenham vs Arsenal - FUBO SPORTS - AQ"
-  },
-  "8a9e79dcb4a97911": {
-   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-   "clearKeys": {
-    "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Atletico Madrid vs Real Betis - PREMIER SPORTS - AQ"
-  },
-  "ae0d3258cd78bc6b": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-   "clearKeys": {
-    "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
-   },
-   "mimeType": "application/dash+xml",
-   "title": "Atletico Madrid vs Real Betis - D Sports ES - AQ"
-  }
- },
- "updated": "2026-12-06T16:34:10+00:00"
+ "players": {},
+ "updated": "2026-12-08T15:50:24+00:00"
 }
