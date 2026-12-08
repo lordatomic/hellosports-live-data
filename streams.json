@@ -24,6 +24,12 @@
    "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828404&key=9f39972b67d6ce22189507d008acwc26",
    "h2": ""
   },
+  "394354bff447564b": {
+   "t": "Bayern Munich vs Slavia Praha",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=394354bff447564b",
+   "h2": ""
+  },
   "3d956e6471e07ce7": {
    "t": "Manchester United vs RB Leipzig",
    "l": "TNT SPORTS - AQ",
@@ -46,6 +52,12 @@
    "t": "Manchester United vs RB Leipzig",
    "l": "DAZN DE - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=160220504d1bf40c",
+   "h2": ""
+  },
+  "95acba2ab5006da7": {
+   "t": "Manchester United vs RB Leipzig",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=95acba2ab5006da7",
    "h2": ""
   },
   "113dd01ce4cedca5": {
@@ -137,6 +149,12 @@
    "l": "Arabic",
    "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828406&key=9f39972b67d6ce22189507d008acwc26",
    "h2": ""
+  },
+  "827f676b55cbf7e2": {
+   "t": "Aston Villa vs PSG",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=827f676b55cbf7e2",
+   "h2": ""
   }
  },
  "players": {
@@ -163,6 +181,14 @@
     "166bae0ddb1cf5f666595af3aa7513b1": "02a006b7a4976e518b4dc349eb1bcea2"
    },
    "title": "Bayern Munich vs Slavia Praha - SONYLIV PPV - AQ"
+  },
+  "394354bff447564b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ztw000agva/out/v1/5cb862f094474a72be490c7f341c4653/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0b6d9b3ac62352bd7eaa789fea870803": "4f9ee24a2652e66a9a9aa24554b1b28b"
+   },
+   "title": "Bayern Munich vs Slavia Praha - DAZN SPORTS - AQ"
   },
   "3d956e6471e07ce7": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
@@ -195,6 +221,14 @@
     "fc3b73199ebefd9274e504164ad74f25": "5d67d165e8e315035ade51dbc4ad372e"
    },
    "title": "Manchester United vs RB Leipzig - DAZN DE - AQ"
+  },
+  "95acba2ab5006da7": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1uumioseep/out/v1/982371f854204375b1aeb6264355e2b5/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "c360034258fa80fa3be670cf8fa91530": "b48db81de27a355a383f75f37b835bfa"
+   },
+   "title": "Manchester United vs RB Leipzig - DAZN SPORTS - AQ"
   },
   "113dd01ce4cedca5": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
@@ -267,7 +301,15 @@
     "3b5c8eb29ed911c1283ce4b7460e2f8a": "b7e8fe03e27c547fb7ab20886425429d"
    },
    "title": "Aston Villa vs PSG - DAZN DE - AQ"
+  },
+  "827f676b55cbf7e2": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bunlbkpqpp/out/v1/d3d6f98918364f9384f6e50bf20c7b2d/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "65291352d820745b62afe459dc93fbd1": "ab8892691887310e612d22fcc14f1c90"
+   },
+   "title": "Aston Villa vs PSG - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-08T20:02:49+00:00"
+ "updated": "2026-12-08T20:08:50+00:00"
 }
