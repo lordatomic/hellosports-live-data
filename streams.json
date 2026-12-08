@@ -30,6 +30,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=394354bff447564b",
    "h2": ""
   },
+  "8b78aa9b0284c959": {
+   "t": "Bayern Munich vs Slavia Praha",
+   "l": "VIX SPANISH - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8b78aa9b0284c959",
+   "h2": ""
+  },
   "3d956e6471e07ce7": {
    "t": "Manchester United vs RB Leipzig",
    "l": "TNT SPORTS - AQ",
@@ -58,6 +64,12 @@
    "t": "Manchester United vs RB Leipzig",
    "l": "DAZN SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=95acba2ab5006da7",
+   "h2": ""
+  },
+  "d16e8b4cee691ae5": {
+   "t": "Manchester United vs RB Leipzig",
+   "l": "VIX SPANISH - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=d16e8b4cee691ae5",
    "h2": ""
   },
   "113dd01ce4cedca5": {
@@ -94,6 +106,12 @@
    "t": "FC Barcelona vs Manchester City",
    "l": "DAZN SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=57152b29f4a4fe76",
+   "h2": ""
+  },
+  "989b5713255813c1": {
+   "t": "FC Barcelona vs Manchester City",
+   "l": "VIX SPANISH - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=989b5713255813c1",
    "h2": ""
   },
   "c114d073": {
@@ -190,6 +208,14 @@
    },
    "title": "Bayern Munich vs Slavia Praha - DAZN SPORTS - AQ"
   },
+  "8b78aa9b0284c959": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqjejirs6/out/v1/5edd423d949e412c98bf34042cb95d4e/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "26215d5b2620191124b261cae571f131": "9d6f2f355542506bf3036dac41efd884"
+   },
+   "title": "Bayern Munich vs Slavia Praha - VIX SPANISH - AQ"
+  },
   "3d956e6471e07ce7": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -230,6 +256,14 @@
    },
    "title": "Manchester United vs RB Leipzig - DAZN SPORTS - AQ"
   },
+  "d16e8b4cee691ae5": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7sxeuob2gp/out/v1/0243b44c809941c7a5e0132e783bab69/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0d575a76662db46da74ab6571c067c82": "245a9258621ae908d64ad3fa9ab22a38"
+   },
+   "title": "Manchester United vs RB Leipzig - VIX SPANISH - AQ"
+  },
   "113dd01ce4cedca5": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -261,6 +295,14 @@
     "dce4a7ff89426ac381484cee47d2ac42": "981659f41fbf0c606d76c8a336d99f74"
    },
    "title": "FC Barcelona vs Manchester City - DAZN SPORTS - AQ"
+  },
+  "989b5713255813c1": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0b39583542a0f4a1a83768664b323307": "84f805944d77cc9c599725657c99db3f"
+   },
+   "title": "FC Barcelona vs Manchester City - VIX SPANISH - AQ"
   },
   "c86cf1f28eb141f7": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
@@ -311,5 +353,5 @@
    "title": "Aston Villa vs PSG - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-08T20:08:50+00:00"
+ "updated": "2026-12-08T20:12:50+00:00"
 }
