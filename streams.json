@@ -1,5 +1,11 @@
 {
  "streams": {
+  "86c49ead203e4462": {
+   "t": "PSV Eindhoven vs Atletico Madrid",
+   "l": "PARAMOUNT+ - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=86c49ead203e4462",
+   "h2": ""
+  },
   "5f2bca71d15df746": {
    "t": "Arsenal vs Real Madrid",
    "l": "TNT SPORTS - AQ",
@@ -18,10 +24,22 @@
    "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
    "h2": ""
   },
+  "052b4cae5edf2661": {
+   "t": "Arsenal vs Real Madrid",
+   "l": "PARAMOUNT+ - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=052b4cae5edf2661",
+   "h2": ""
+  },
   "1a06d8cc2fb46919": {
    "t": "Borussia Dortmund vs Inter Milan",
    "l": "CBS SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1a06d8cc2fb46919",
+   "h2": ""
+  },
+  "36b9577090a7e3e9": {
+   "t": "Borussia Dortmund vs Inter Milan",
+   "l": "PARAMOUNT+ - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=36b9577090a7e3e9",
    "h2": ""
   },
   "35cb99fe4143cd6b": {
@@ -29,9 +47,23 @@
    "l": "TNT SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=35cb99fe4143cd6b",
    "h2": ""
+  },
+  "f6d5766186f2ab2a": {
+   "t": "Liverpool vs FC Porto",
+   "l": "PARAMOUNT+ - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f6d5766186f2ab2a",
+   "h2": ""
   }
  },
  "players": {
+  "86c49ead203e4462": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "2a953955ec6fc684b6839d52d128b4d9": "d516d4c20ddc2272d852192342bcac05"
+   },
+   "title": "PSV Eindhoven vs Atletico Madrid - PARAMOUNT+ - AQ"
+  },
   "5f2bca71d15df746": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -39,6 +71,14 @@
     "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
    },
    "title": "Arsenal vs Real Madrid - TNT SPORTS - AQ"
+  },
+  "052b4cae5edf2661": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "d5f59fe7d4e53de48e005dce40b5b231": "9735e609490c81fb8dd309f6f1387b29"
+   },
+   "title": "Arsenal vs Real Madrid - PARAMOUNT+ - AQ"
   },
   "1a06d8cc2fb46919": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
@@ -48,6 +88,14 @@
    },
    "title": "Borussia Dortmund vs Inter Milan - CBS SPORTS - AQ"
   },
+  "36b9577090a7e3e9": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "2e758024cdf4dfe3602dd1a2ab553846": "f6ef0e8d2dfcec6b00e7cc27397bc4d0"
+   },
+   "title": "Borussia Dortmund vs Inter Milan - PARAMOUNT+ - AQ"
+  },
   "35cb99fe4143cd6b": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -55,7 +103,15 @@
     "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
    },
    "title": "Liverpool vs FC Porto - TNT SPORTS - AQ"
+  },
+  "f6d5766186f2ab2a": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "ca35c868099b59475c94acf7b841552c": "d558c7cb75bd34d8e2aff8c4ca815fd9"
+   },
+   "title": "Liverpool vs FC Porto - PARAMOUNT+ - AQ"
   }
  },
- "updated": "2026-12-09T19:38:13+00:00"
+ "updated": "2026-12-09T19:38:48+00:00"
 }
