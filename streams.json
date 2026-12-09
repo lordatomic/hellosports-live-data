@@ -36,6 +36,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=bb3c529876dd96f1",
    "h2": ""
   },
+  "df13821bca31c8b5": {
+   "t": "PSV Eindhoven vs Atletico Madrid",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=df13821bca31c8b5",
+   "h2": ""
+  },
   "5f2bca71d15df746": {
    "t": "Arsenal vs Real Madrid",
    "l": "TNT SPORTS - AQ",
@@ -200,6 +206,14 @@
    },
    "title": "PSV Eindhoven vs Atletico Madrid - DAZN DE - AQ"
   },
+  "df13821bca31c8b5": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "112ad0bbb5536d48df76aed16c347108": "3c76ea8c682252ed1789d1cdb4345501"
+   },
+   "title": "PSV Eindhoven vs Atletico Madrid - DAZN SPORTS - AQ"
+  },
   "5f2bca71d15df746": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -313,5 +327,5 @@
    "title": "Liverpool vs FC Porto - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-09T20:02:49+00:00"
+ "updated": "2026-12-09T20:08:49+00:00"
 }
