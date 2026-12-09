@@ -1,47 +1,5 @@
 {
  "streams": {
-  "113dd01ce4cedca5": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "PARAMOUNT+ - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=113dd01ce4cedca5",
-   "h2": ""
-  },
-  "ba384043a5d013d2": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=ba384043a5d013d2",
-   "h2": ""
-  },
-  "d42e470453979d81": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "DAZN DE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=d42e470453979d81",
-   "h2": ""
-  },
-  "587ccd7e": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828405&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8"
-  },
-  "c8acfff5": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
-   "h2": ""
-  },
-  "57152b29f4a4fe76": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=57152b29f4a4fe76",
-   "h2": ""
-  },
-  "989b5713255813c1": {
-   "t": "FC Barcelona vs Manchester City",
-   "l": "VIX SPANISH - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=989b5713255813c1",
-   "h2": ""
-  },
   "b059a5d683f62012": {
    "t": "Aston Villa vs PSG",
    "l": "PARAMOUNT+ - AQ",
@@ -86,46 +44,6 @@
   }
  },
  "players": {
-  "113dd01ce4cedca5": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "50940476b5f7f79abd26136265bcbe77": "e211fb6c1ed269e8740b4ea93b8d2cbb"
-   },
-   "title": "FC Barcelona vs Manchester City - PARAMOUNT+ - AQ"
-  },
-  "ba384043a5d013d2": {
-   "manifest": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "ca3a121090d4b004d2494c9ad87ea4e3": "eb4741a956587355b82e16d0868a7ce3"
-   },
-   "title": "FC Barcelona vs Manchester City - SONYLIV PPV - AQ"
-  },
-  "d42e470453979d81": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vfiiarboyn/out/v1/4bdf98f41b064defb23944d37fae6ea6/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "223eefca593ea75194f8467cf5422a43": "092a1bb381d725a59111b390ce9644bc"
-   },
-   "title": "FC Barcelona vs Manchester City - DAZN DE - AQ"
-  },
-  "57152b29f4a4fe76": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xcrw1txlod/out/v1/894996399d624e939cc923e162848e51/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "dce4a7ff89426ac381484cee47d2ac42": "981659f41fbf0c606d76c8a336d99f74"
-   },
-   "title": "FC Barcelona vs Manchester City - DAZN SPORTS - AQ"
-  },
-  "989b5713255813c1": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0b39583542a0f4a1a83768664b323307": "84f805944d77cc9c599725657c99db3f"
-   },
-   "title": "FC Barcelona vs Manchester City - VIX SPANISH - AQ"
-  },
   "b059a5d683f62012": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eg0zsho8ni/out/v1/9c3ffc9b630b49f1b5b53be42d15325d/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -167,5 +85,5 @@
    "title": "Aston Villa vs PSG - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-09T01:31:31+00:00"
+ "updated": "2026-12-09T01:32:05+00:00"
 }
