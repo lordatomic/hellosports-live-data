@@ -1,41 +1,5 @@
 {
  "streams": {
-  "3d956e6471e07ce7": {
-   "t": "Manchester United vs RB Leipzig",
-   "l": "TNT SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=3d956e6471e07ce7",
-   "h2": ""
-  },
-  "cac94f199cae1e43": {
-   "t": "Manchester United vs RB Leipzig",
-   "l": "PARAMOUNT+ - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=cac94f199cae1e43",
-   "h2": ""
-  },
-  "e9fb43b8d19926e7": {
-   "t": "Manchester United vs RB Leipzig",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=e9fb43b8d19926e7",
-   "h2": ""
-  },
-  "160220504d1bf40c": {
-   "t": "Manchester United vs RB Leipzig",
-   "l": "DAZN DE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=160220504d1bf40c",
-   "h2": ""
-  },
-  "95acba2ab5006da7": {
-   "t": "Manchester United vs RB Leipzig",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=95acba2ab5006da7",
-   "h2": ""
-  },
-  "d16e8b4cee691ae5": {
-   "t": "Manchester United vs RB Leipzig",
-   "l": "VIX SPANISH - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=d16e8b4cee691ae5",
-   "h2": ""
-  },
   "113dd01ce4cedca5": {
    "t": "FC Barcelona vs Manchester City",
    "l": "PARAMOUNT+ - AQ",
@@ -122,54 +86,6 @@
   }
  },
  "players": {
-  "3d956e6471e07ce7": {
-   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
-   },
-   "title": "Manchester United vs RB Leipzig - TNT SPORTS - AQ"
-  },
-  "cac94f199cae1e43": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4hvm3rqvmh/out/v1/19cdcbd5ab864561b21dbdd7102bdb71/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "e4ac337f8da0af5839cb3c6c4c2ab980": "9458c5ebe84740ca2f4f7279fc3c55a2"
-   },
-   "title": "Manchester United vs RB Leipzig - PARAMOUNT+ - AQ"
-  },
-  "e9fb43b8d19926e7": {
-   "manifest": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "2e21f78e2bb8599546f389d8fa2c8e77": "b3f169f1142d50673c330886ab9d609d"
-   },
-   "title": "Manchester United vs RB Leipzig - SONYLIV PPV - AQ"
-  },
-  "160220504d1bf40c": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9irgirudgl/out/v1/d616f3bb3c4f44cd84bd9a032f10a989/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "fc3b73199ebefd9274e504164ad74f25": "5d67d165e8e315035ade51dbc4ad372e"
-   },
-   "title": "Manchester United vs RB Leipzig - DAZN DE - AQ"
-  },
-  "95acba2ab5006da7": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1uumioseep/out/v1/982371f854204375b1aeb6264355e2b5/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "c360034258fa80fa3be670cf8fa91530": "b48db81de27a355a383f75f37b835bfa"
-   },
-   "title": "Manchester United vs RB Leipzig - DAZN SPORTS - AQ"
-  },
-  "d16e8b4cee691ae5": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7sxeuob2gp/out/v1/0243b44c809941c7a5e0132e783bab69/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0d575a76662db46da74ab6571c067c82": "245a9258621ae908d64ad3fa9ab22a38"
-   },
-   "title": "Manchester United vs RB Leipzig - VIX SPANISH - AQ"
-  },
   "113dd01ce4cedca5": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -251,5 +167,5 @@
    "title": "Aston Villa vs PSG - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-09T01:30:55+00:00"
+ "updated": "2026-12-09T01:31:31+00:00"
 }
