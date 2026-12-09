@@ -72,6 +72,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=065967b60a117704",
    "h2": ""
   },
+  "476f7a4dbc059899": {
+   "t": "Arsenal vs Real Madrid",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=476f7a4dbc059899",
+   "h2": ""
+  },
   "1a06d8cc2fb46919": {
    "t": "Borussia Dortmund vs Inter Milan",
    "l": "CBS SPORTS - AQ",
@@ -114,6 +120,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=447857945f9a8fa3",
    "h2": ""
   },
+  "649cc467518acff8": {
+   "t": "Borussia Dortmund vs Inter Milan",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=649cc467518acff8",
+   "h2": ""
+  },
   "35cb99fe4143cd6b": {
    "t": "Liverpool vs FC Porto",
    "l": "TNT SPORTS - AQ",
@@ -154,6 +166,12 @@
    "t": "Liverpool vs FC Porto",
    "l": "DAZN DE - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=6a9a3fe45fcd46a4",
+   "h2": ""
+  },
+  "fd125c8a9a98f2a5": {
+   "t": "Liverpool vs FC Porto",
+   "l": "DAZN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=fd125c8a9a98f2a5",
    "h2": ""
   }
  },
@@ -206,6 +224,14 @@
    },
    "title": "Arsenal vs Real Madrid - SONYLIV PPV - AQ"
   },
+  "476f7a4dbc059899": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "e2fdb6c4949c2c229f25c78686cd9175": "48bd277cb068e04d9d5786928932aabb"
+   },
+   "title": "Arsenal vs Real Madrid - DAZN SPORTS - AQ"
+  },
   "1a06d8cc2fb46919": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -238,6 +264,14 @@
    },
    "title": "Borussia Dortmund vs Inter Milan - SONYLIV PPV - AQ"
   },
+  "649cc467518acff8": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8sle6uci1v/out/v1/fba42dc9d6f64f46b86fe888e4062db8/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "1ddcb9f85ab85bc99d116344dae21f9c": "2d2679cc1722cbb4f6f7d793ad5ef394"
+   },
+   "title": "Borussia Dortmund vs Inter Milan - DAZN SPORTS - AQ"
+  },
   "35cb99fe4143cd6b": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -269,7 +303,15 @@
     "881118c7a8020e00416e3473fa1f4eab": "2181ef5890773f578a42f09edbde7419"
    },
    "title": "Liverpool vs FC Porto - DAZN DE - AQ"
+  },
+  "fd125c8a9a98f2a5": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "9247542da5df4dd8215ad793d7c07388": "512d60c902580d25086b92370c2c249e"
+   },
+   "title": "Liverpool vs FC Porto - DAZN SPORTS - AQ"
   }
  },
- "updated": "2026-12-09T19:56:50+00:00"
+ "updated": "2026-12-09T20:02:49+00:00"
 }
