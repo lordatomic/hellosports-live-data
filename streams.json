@@ -11,6 +11,12 @@
    "l": "CBS SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1a06d8cc2fb46919",
    "h2": ""
+  },
+  "35cb99fe4143cd6b": {
+   "t": "Liverpool vs FC Porto",
+   "l": "TNT SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=35cb99fe4143cd6b",
+   "h2": ""
   }
  },
  "players": {
@@ -29,7 +35,15 @@
     "d9623774ac5c8c351aafe97c5fe70267": "5164e6d05164a2d65fa8fcc962aa4861"
    },
    "title": "Borussia Dortmund vs Inter Milan - CBS SPORTS - AQ"
+  },
+  "35cb99fe4143cd6b": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
+   },
+   "title": "Liverpool vs FC Porto - TNT SPORTS - AQ"
   }
  },
- "updated": "2026-12-09T12:28:49+00:00"
+ "updated": "2026-12-09T12:32:49+00:00"
 }
