@@ -24,6 +24,18 @@
    "h1": "https://mahsunsports.xyz/event.html?id=androstreamlivetb3",
    "h2": ""
   },
+  "668a5948c881709b": {
+   "t": "PSV Eindhoven vs Atletico Madrid",
+   "l": "SONYLIV PPV - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=668a5948c881709b",
+   "h2": ""
+  },
+  "bb3c529876dd96f1": {
+   "t": "PSV Eindhoven vs Atletico Madrid",
+   "l": "DAZN DE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=bb3c529876dd96f1",
+   "h2": ""
+  },
   "5f2bca71d15df746": {
    "t": "Arsenal vs Real Madrid",
    "l": "TNT SPORTS - AQ",
@@ -96,6 +108,12 @@
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=56bd7ca44a012e0e",
    "h2": ""
   },
+  "447857945f9a8fa3": {
+   "t": "Borussia Dortmund vs Inter Milan",
+   "l": "SONYLIV PPV - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=447857945f9a8fa3",
+   "h2": ""
+  },
   "35cb99fe4143cd6b": {
    "t": "Liverpool vs FC Porto",
    "l": "TNT SPORTS - AQ",
@@ -131,6 +149,12 @@
    "l": "SONYLIV PPV - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=5effaacb0eb6d7c9",
    "h2": ""
+  },
+  "6a9a3fe45fcd46a4": {
+   "t": "Liverpool vs FC Porto",
+   "l": "DAZN DE - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=6a9a3fe45fcd46a4",
+   "h2": ""
   }
  },
  "players": {
@@ -141,6 +165,22 @@
     "2a953955ec6fc684b6839d52d128b4d9": "d516d4c20ddc2272d852192342bcac05"
    },
    "title": "PSV Eindhoven vs Atletico Madrid - PARAMOUNT+ - AQ"
+  },
+  "668a5948c881709b": {
+   "manifest": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "905acb0184b8a648f19cab59bfee26f7": "5e48fe14a08f71b2da9e262097be3d32"
+   },
+   "title": "PSV Eindhoven vs Atletico Madrid - SONYLIV PPV - AQ"
+  },
+  "bb3c529876dd96f1": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0fb5041076544a77ad0f1d701a7ab5d7": "3ef3289db3fdd6871ee36a6f2d09b33b"
+   },
+   "title": "PSV Eindhoven vs Atletico Madrid - DAZN DE - AQ"
   },
   "5f2bca71d15df746": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
@@ -190,6 +230,14 @@
    },
    "title": "Borussia Dortmund vs Inter Milan - DAZN DE - AQ"
   },
+  "447857945f9a8fa3": {
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "1e9e5cbb2ec94b0583c9a9a93c0f1386": "b6ebb4ba6439050dd1667164f5f048b8"
+   },
+   "title": "Borussia Dortmund vs Inter Milan - SONYLIV PPV - AQ"
+  },
   "35cb99fe4143cd6b": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -213,7 +261,15 @@
     "1de5e5852be6f4d1b6ee99fb1c45d424": "25ff5c234e054f38de004913a4795c06"
    },
    "title": "Liverpool vs FC Porto - SONYLIV PPV - AQ"
+  },
+  "6a9a3fe45fcd46a4": {
+   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "881118c7a8020e00416e3473fa1f4eab": "2181ef5890773f578a42f09edbde7419"
+   },
+   "title": "Liverpool vs FC Porto - DAZN DE - AQ"
   }
  },
- "updated": "2026-12-09T19:52:49+00:00"
+ "updated": "2026-12-09T19:56:50+00:00"
 }
