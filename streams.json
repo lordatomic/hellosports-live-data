@@ -5,8 +5,23 @@
    "l": "English",
    "h1": "https://www.youtube.com/embed/briFPwg1lTA?si=4N0nBW6sOT9fzMQj",
    "h2": ""
+  },
+  "7a424ce588606ee8": {
+   "t": "Kerala Blasters vs SC Delhi",
+   "l": "SONYLIV PPV - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7a424ce588606ee8",
+   "h2": ""
   }
  },
- "players": {},
- "updated": "2026-12-10T11:16:12+00:00"
+ "players": {
+  "7a424ce588606ee8": {
+   "manifest": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0deaad7e7ee0944d0e02da0c78475cc9": "95e2a5a89d30addacab1abc6bd775144"
+   },
+   "title": "Kerala Blasters vs SC Delhi - SONYLIV PPV - AQ"
+  }
+ },
+ "updated": "2026-12-10T11:28:49+00:00"
 }
