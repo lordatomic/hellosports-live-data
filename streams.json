@@ -1,47 +1,5 @@
 {
  "streams": {
-  "5f2bca71d15df746": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "TNT SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=5f2bca71d15df746",
-   "h2": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8"
-  },
-  "741e521a": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828397&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
-  },
-  "b34b7d82": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/33982309.m3u8",
-   "h2": ""
-  },
-  "052b4cae5edf2661": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "PARAMOUNT+ - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=052b4cae5edf2661",
-   "h2": ""
-  },
-  "ac8df4ff": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "English",
-   "h1": "https://mahsunsports.xyz/event.html?id=androstreamlivetb",
-   "h2": ""
-  },
-  "065967b60a117704": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=065967b60a117704",
-   "h2": ""
-  },
-  "476f7a4dbc059899": {
-   "t": "Arsenal vs Real Madrid",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=476f7a4dbc059899",
-   "h2": ""
-  },
   "1a06d8cc2fb46919": {
    "t": "Borussia Dortmund vs Inter Milan",
    "l": "CBS SPORTS - AQ",
@@ -146,38 +104,6 @@
   }
  },
  "players": {
-  "5f2bca71d15df746": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
-   },
-   "title": "Arsenal vs Real Madrid - TNT SPORTS - AQ"
-  },
-  "052b4cae5edf2661": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "d5f59fe7d4e53de48e005dce40b5b231": "9735e609490c81fb8dd309f6f1387b29"
-   },
-   "title": "Arsenal vs Real Madrid - PARAMOUNT+ - AQ"
-  },
-  "065967b60a117704": {
-   "manifest": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "2845dee7930217818725f619b062e097": "2683acd746a2e36108f0512f99e10073"
-   },
-   "title": "Arsenal vs Real Madrid - SONYLIV PPV - AQ"
-  },
-  "476f7a4dbc059899": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "e2fdb6c4949c2c229f25c78686cd9175": "48bd277cb068e04d9d5786928932aabb"
-   },
-   "title": "Arsenal vs Real Madrid - DAZN SPORTS - AQ"
-  },
   "1a06d8cc2fb46919": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -267,5 +193,5 @@
    "title": "Liverpool vs FC Porto - TNT SPORTS BR AQ"
   }
  },
- "updated": "2026-12-10T01:30:54+00:00"
+ "updated": "2026-12-10T01:31:28+00:00"
 }
