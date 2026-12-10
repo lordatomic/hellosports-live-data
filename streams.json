@@ -1,53 +1,5 @@
 {
  "streams": {
-  "1a06d8cc2fb46919": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "CBS SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1a06d8cc2fb46919",
-   "h2": ""
-  },
-  "36b9577090a7e3e9": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "PARAMOUNT+ - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=36b9577090a7e3e9",
-   "h2": ""
-  },
-  "93983921": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "English",
-   "h1": "https://mahsunsports.xyz/event.html?id=androstreamlivetb2",
-   "h2": ""
-  },
-  "7ec2e744": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/88508431.m3u8",
-   "h2": ""
-  },
-  "bf9e1d6e": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828398&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
-  },
-  "56bd7ca44a012e0e": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "DAZN DE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=56bd7ca44a012e0e",
-   "h2": ""
-  },
-  "447857945f9a8fa3": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=447857945f9a8fa3",
-   "h2": ""
-  },
-  "649cc467518acff8": {
-   "t": "Borussia Dortmund vs Inter Milan",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=649cc467518acff8",
-   "h2": ""
-  },
   "35cb99fe4143cd6b": {
    "t": "Liverpool vs FC Porto",
    "l": "TNT SPORTS - AQ",
@@ -104,46 +56,6 @@
   }
  },
  "players": {
-  "1a06d8cc2fb46919": {
-   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "d9623774ac5c8c351aafe97c5fe70267": "5164e6d05164a2d65fa8fcc962aa4861"
-   },
-   "title": "Borussia Dortmund vs Inter Milan - CBS SPORTS - AQ"
-  },
-  "36b9577090a7e3e9": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "2e758024cdf4dfe3602dd1a2ab553846": "f6ef0e8d2dfcec6b00e7cc27397bc4d0"
-   },
-   "title": "Borussia Dortmund vs Inter Milan - PARAMOUNT+ - AQ"
-  },
-  "56bd7ca44a012e0e": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "02cd79ade42f40f626e5fd218e9cd3da": "c32452fd81ee908b706fd70d60eb57c3"
-   },
-   "title": "Borussia Dortmund vs Inter Milan - DAZN DE - AQ"
-  },
-  "447857945f9a8fa3": {
-   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "1e9e5cbb2ec94b0583c9a9a93c0f1386": "b6ebb4ba6439050dd1667164f5f048b8"
-   },
-   "title": "Borussia Dortmund vs Inter Milan - SONYLIV PPV - AQ"
-  },
-  "649cc467518acff8": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8sle6uci1v/out/v1/fba42dc9d6f64f46b86fe888e4062db8/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "1ddcb9f85ab85bc99d116344dae21f9c": "2d2679cc1722cbb4f6f7d793ad5ef394"
-   },
-   "title": "Borussia Dortmund vs Inter Milan - DAZN SPORTS - AQ"
-  },
   "35cb99fe4143cd6b": {
    "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -193,5 +105,5 @@
    "title": "Liverpool vs FC Porto - TNT SPORTS BR AQ"
   }
  },
- "updated": "2026-12-10T01:31:28+00:00"
+ "updated": "2026-12-10T01:31:58+00:00"
 }
