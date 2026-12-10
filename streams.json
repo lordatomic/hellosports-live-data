@@ -1,47 +1,5 @@
 {
  "streams": {
-  "86c49ead203e4462": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "PARAMOUNT+ - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=86c49ead203e4462",
-   "h2": ""
-  },
-  "38fb2895": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828396&key=9f39972b67d6ce22189507d008acwc26",
-   "h2": ""
-  },
-  "07eba9f5": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "Spanish",
-   "h1": "https://lordatomic.github.io/uefa/plyr?x=https://live05.wecile.app/live/87547578.m3u8",
-   "h2": ""
-  },
-  "08140d74": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "English",
-   "h1": "https://mahsunsports.xyz/event.html?id=androstreamlivetb3",
-   "h2": ""
-  },
-  "668a5948c881709b": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "SONYLIV PPV - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=668a5948c881709b",
-   "h2": ""
-  },
-  "bb3c529876dd96f1": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "DAZN DE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=bb3c529876dd96f1",
-   "h2": ""
-  },
-  "df13821bca31c8b5": {
-   "t": "PSV Eindhoven vs Atletico Madrid",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=df13821bca31c8b5",
-   "h2": ""
-  },
   "5f2bca71d15df746": {
    "t": "Arsenal vs Real Madrid",
    "l": "TNT SPORTS - AQ",
@@ -188,38 +146,6 @@
   }
  },
  "players": {
-  "86c49ead203e4462": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "2a953955ec6fc684b6839d52d128b4d9": "d516d4c20ddc2272d852192342bcac05"
-   },
-   "title": "PSV Eindhoven vs Atletico Madrid - PARAMOUNT+ - AQ"
-  },
-  "668a5948c881709b": {
-   "manifest": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "905acb0184b8a648f19cab59bfee26f7": "5e48fe14a08f71b2da9e262097be3d32"
-   },
-   "title": "PSV Eindhoven vs Atletico Madrid - SONYLIV PPV - AQ"
-  },
-  "bb3c529876dd96f1": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0fb5041076544a77ad0f1d701a7ab5d7": "3ef3289db3fdd6871ee36a6f2d09b33b"
-   },
-   "title": "PSV Eindhoven vs Atletico Madrid - DAZN DE - AQ"
-  },
-  "df13821bca31c8b5": {
-   "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "112ad0bbb5536d48df76aed16c347108": "3c76ea8c682252ed1789d1cdb4345501"
-   },
-   "title": "PSV Eindhoven vs Atletico Madrid - DAZN SPORTS - AQ"
-  },
   "5f2bca71d15df746": {
    "manifest": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
    "mimeType": "application/dash+xml",
@@ -341,5 +267,5 @@
    "title": "Liverpool vs FC Porto - TNT SPORTS BR AQ"
   }
  },
- "updated": "2026-12-09T20:18:49+00:00"
+ "updated": "2026-12-10T01:30:54+00:00"
 }
