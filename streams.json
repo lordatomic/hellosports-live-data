@@ -37,55 +37,13 @@
    "h2": ""
   }
  },
- "players": {
-  "c1c3e1732ab70061": {
-   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-   },
-   "title": "Malaga vs FC Barcelona - TSN - AQ"
-  },
-  "0630a32994ebd136": {
-   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
-   },
-   "title": "Malaga vs FC Barcelona - beIN SPORTS - AQ"
-  },
-  "f50dba2c0c0a751d": {
-   "manifest": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "902e5ec0e3d05e665daa32fc23f4f59e": "7b2322a273843921a43e2c61dac7cae3"
-   },
-   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - SPORTV BR - AQ"
-  },
-  "d7e046605dfd5200": {
-   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
-   },
-   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - SPORTDIGITAL FUSSBALL - AQ"
-  },
-  "fc9c9a12fc760b08": {
-   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "d1a163914db8ffad2c3e94f979896a0d": "9728800a3959aafdd5b0bcfbf3768811"
-   },
-   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - FOX Deportes"
-  },
-  "38a5395d0c021133": {
-   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
-   "mimeType": "application/dash+xml",
-   "clearKeys": {
-    "8ec2e6248abe2e10e16e439c9b85ffd8": "f121b015c2a5197828355fb6a874c297"
-   },
-   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - FOX ONE AQ"
-  }
+ "p": {
+  "c1c3e1732ab70061": "sVZv7e-zH8b3aGGIHL9VrXTlIFux3cdv2XDVoRkk0wYGvFyOuHlOpaCijfXjirurhWlyNjiN7sXRsP9aXhTNRAyZIb1NpZozIDz5VJcKNFzGwKUnIcy-5wq3yFZiFcljFD_qoiXHB7KrM1x1waW1dttYA-9j0SMiGulOJfE6BG_TLMrBflLQd2uiJ7f83IEsCwXFiR0x0c7nGYYXpwEbTW6x0cQG8Kbyr1aAlhZbABmrVsV4_Yf0by2iKbRcoMGNQluflbys4COEXvtqMNuaZNQIaC3sOnedJtoySCK3JbX_t9nplt1Jq78C1aJFnol0B6FvwqWf5bSS8iur87-NRlKxsr2mtWVnyAFuk-daRCFOInJkPnMWM-6WV1U2KKIbWZXk2rRCzQobZdCJ35T0",
+  "0630a32994ebd136": "i0igY_i1FCA2kY25iwtF6Yof2GKsq4FV1Ti2cSuxjL01DwqaeCEw_KuacXi4kVJd-OZ9JN1IomYfn1of5d9SVNR13ku8xcs_HZ8xHpb1xjlyTW5TXIWZJnPK_unBQrOB_S39VPjfWehE0NVX4WH_h49dm3vfoTnBtIgcNtXkuEP8z-al9Gb4KbIziF6r3ZBh8maG2DrHLpy4-WiuSvK3Zl50emXUtv9YACEYnCJ5ro-RVVOCoKS5nxvtquHtU8Cccl_GHVGrP7e3ftKSuIFzScbp0epDAiU4KMOhoCy_LFP70hr7rdU0fkA8Ny_p9TXnNAuK0HK2SmPLqlsZgv5fY8biB_nvTZLQq-LdHGXEh3s3eAgkSxFVVbJncVAdQ9KbN4_ssQBbK9k4gjExl9vatauYVNs8W7o",
+  "f50dba2c0c0a751d": "TI4l4_eYVkfqlcVAWvjd7K4QKDuNNCsIbs13p7jO48_ujjs1Q20csxkZLbEpouyT5BIUDcL0dcqdXcVwLIaB7tkGlC86bAdfNzOcnnnDsZV8-SrrK7iB5uA1DHCduf-BVtTIxNMOWdsOWcdRvhV794k6in1yEm0SCdeXNcsNzfIYZTa5eS9w9b66SJy2sqPXnY60JvWJSUJ4UasC8DtMG5trJc-lLYQQ2tV4Irmardu3fKQtFhtLxl5Qub72yCunQO7_sBGHaNiTGcxytRQ5mTZ-Ekq2j0FVXRaM07oD8EnpFVBictFQohj6RqBXGYYscudq3ujWz0d2vcqjnuAE-POebqZ8I9aNP-tgze29e-iaQxsSjgAJZIAUefbD0rBK5I_74UzCVDmq6ioKaYzmGmFBIdO1nAWR7BwfiIGB8nRocApY8Q",
+  "d7e046605dfd5200": "DtG__t7035WObXvt2bIYuPKSQp-ajAroJ68aC2yLPF7IaOsfD02_it28Oyp1V-CIz47eHonr5zSmq6oHgaH-SOz5x7HwQZoGNWwWYotnYng_2cN5UriSLffZTYSENuMRsRV4wGjLOCKhrNfnb9qL5fhKWjwuy4hsT05_hXWxQPXzzYQ5HF7z65w1mgRHtwB4p3qosIsh-oD2GeXafy6ly_Zkvti2a0eX12CA91AvCRu8_OyDDrb9xbEQlQqZ1po78bjJ7EBcMt-r0aroxPT3CB0JfHaLkYBV6Tv8Lz7LSz3LJknMtyjLZqUe0MPD7q9ZjrOHtnFm6Pg6L2RRW_CT-Qz00Hargf6Kc20hrgykTvA9jxXQrDMM5lj8oQoG_uA6u74H6-CwPh287RM8_YEo_TDgvyyP7xKnuXc7UHRn53um4JHBWyUrppEsIlIMo0U",
+  "fc9c9a12fc760b08": "fmIPv-hcrKWF0I-QHtFmQMRsMSJGXTrOSEUTQFkQi2lyINH7Lw1HplLdrFe8k9W8TY5nMDbw0gg0PSgZK-Js6PCkV30VW5kpMN-zNw6lwauAfaEh-G8g2ooch7T8MhsGiUKRs6715TT5AsZELpnlH6tEWgnZQvwdAOg_BOFqvjh4E83Mg9-zoNl6uQSiyNwcAOn4YNGCrv8sEKac3m7Iw1so6GSaGozmVhf-UvPjDUT91fzwi6gcIzQb7V5x3a21I_c6znW2vO2cPBZAUf_yvQoremB7ByEJh8FrMkKMLvueyp4Z2SxRA0q4IlcbrQLopHMVMe5pn9x8AXMgddtsWTuw0RJd2aHGt11JchYfqVzGPwoIpL8i2N84VodEYCDqaZ5LKLauaLJc4UJofPXSc_RQahRdxvy3mh_phV0DSqvm0DE",
+  "38a5395d0c021133": "xbj_vwUiM_PfVG49sItRt3rOQ3M_ZphV0fCC8_qoIrZPE3nbeVUOejwLWAC-5kZ6PxHGHM4hgV75CiP4XjWbfDHpd1x64HdUdRqEYqD-Gv0_mdV7KpqI2D2i3x2pPDdWB101S9CvMwEjkss5XpA3lhjbxVSnTDtQ54wfxgL6nbzYLhGAJTjCMn7xzuYfjI1jRJcDEeF9exulfmr_ig7drWQylvrvbC8zGKxUc_dZFaXQ123xXoMTKzrQAkGd5Khx_0-d_xIMcQAfoz0Oyd-S-tAJbGMnYUQoHvW1d3pR9vhte2_pKJZhS8wvWxUq5_mwQW8KhiuftRJ0-zfzNfR_RlhyPMzHuTOcc_Q7XO9Squqkgf-MqlStA5Uzrc67J13eu92gDPD-c-11r3kGkwHBU43zDelrK4lV7NKj3TpneHaK2rHVzq76"
  },
- "updated": "2026-12-12T06:08:21+00:00"
+ "updated": "2026-12-12T10:40:41+00:00"
 }
