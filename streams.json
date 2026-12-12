@@ -11,6 +11,30 @@
    "l": "beIN SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=0630a32994ebd136",
    "h2": ""
+  },
+  "f50dba2c0c0a751d": {
+   "t": "Al Nassr FC Riyadh vs Al Shabab Riyadh",
+   "l": "SPORTV BR - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f50dba2c0c0a751d",
+   "h2": ""
+  },
+  "d7e046605dfd5200": {
+   "t": "Al Nassr FC Riyadh vs Al Shabab Riyadh",
+   "l": "SPORTDIGITAL FUSSBALL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=d7e046605dfd5200",
+   "h2": ""
+  },
+  "fc9c9a12fc760b08": {
+   "t": "Al Nassr FC Riyadh vs Al Shabab Riyadh",
+   "l": "FOX Deportes",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=fc9c9a12fc760b08",
+   "h2": ""
+  },
+  "38a5395d0c021133": {
+   "t": "Al Nassr FC Riyadh vs Al Shabab Riyadh",
+   "l": "FOX ONE AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=38a5395d0c021133",
+   "h2": ""
   }
  },
  "players": {
@@ -29,7 +53,39 @@
     "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
    },
    "title": "Malaga vs FC Barcelona - beIN SPORTS - AQ"
+  },
+  "f50dba2c0c0a751d": {
+   "manifest": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "902e5ec0e3d05e665daa32fc23f4f59e": "7b2322a273843921a43e2c61dac7cae3"
+   },
+   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - SPORTV BR - AQ"
+  },
+  "d7e046605dfd5200": {
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
+   },
+   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - SPORTDIGITAL FUSSBALL - AQ"
+  },
+  "fc9c9a12fc760b08": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "d1a163914db8ffad2c3e94f979896a0d": "9728800a3959aafdd5b0bcfbf3768811"
+   },
+   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - FOX Deportes"
+  },
+  "38a5395d0c021133": {
+   "manifest": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "8ec2e6248abe2e10e16e439c9b85ffd8": "f121b015c2a5197828355fb6a874c297"
+   },
+   "title": "Al Nassr FC Riyadh vs Al Shabab Riyadh - FOX ONE AQ"
   }
  },
- "updated": "2026-12-12T06:04:21+00:00"
+ "updated": "2026-12-12T06:08:21+00:00"
 }
