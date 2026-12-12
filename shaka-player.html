@@ -7,6 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <title>Live stream</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/shaka-player@5.2.4/dist/controls.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@600&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#000;color:#EDF2F9;font:400 15px/1.5 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
@@ -29,6 +30,21 @@ html,body{overflow:hidden}
   margin-top:14px;padding:8px 18px;border-radius:999px;cursor:pointer;font:600 13px/1 inherit;color:#17130A;
   border:none;background:linear-gradient(100deg,#FDBE02,#FFF);
 }
+
+/* ---------- WATERMARK ---------- */
+#watermark{
+  position:absolute;bottom:70px;left:50%;transform:translateX(-50%);
+  z-index:9996;pointer-events:none;user-select:none;
+  display:flex;align-items:center;gap:8px;opacity:.55;transition:opacity .5s;
+}
+.wm-rule{width:18px;height:1px;background:linear-gradient(90deg,transparent,rgba(232,0,29,.9))}
+.wm-rule.r{background:linear-gradient(90deg,rgba(232,0,29,.9),transparent)}
+.wm-inner{display:flex;flex-direction:column;align-items:center;gap:1px}
+.wm-name{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:4px;line-height:1;color:#fff;white-space:nowrap;
+  text-shadow:0 1px 8px #000,0 0 24px rgba(0,0,0,.9)}
+.wm-name .r{color:#e8001d}
+.wm-url{font-family:'Rajdhani',sans-serif;font-size:9px;font-weight:600;letter-spacing:3px;color:rgba(255,255,255,.7);
+  white-space:nowrap;text-shadow:0 1px 6px rgba(0,0,0,.9);text-transform:uppercase}
 
 /* ---------- STATUS TOAST ---------- */
 #status{
@@ -368,6 +384,25 @@ async function mountShaka(record, token){
   const loadEl = makeLoadingEl();
   container.appendChild(loadEl);
 
+  const markEl = document.createElement("div");
+  markEl.id = "watermark";
+  markEl.setAttribute("aria-hidden", "true");
+  markEl.innerHTML = '<div class="wm-rule"></div><div class="wm-inner">'
+    + '<div class="wm-name">HELLO<span class="r">SPORTS</span></div>'
+    + '<div class="wm-url">hellosports.site</div></div><div class="wm-rule r"></div>';
+  container.appendChild(markEl);
+  // Dims to .30 three seconds into playback; back to .55 on pause, mouse move or touch.
+  let wmTimer = 0;
+  const wmWake = () => {
+    markEl.style.opacity = ".55";
+    clearTimeout(wmTimer);
+    wmTimer = setTimeout(() => { if(!vid.paused) markEl.style.opacity = ".30"; }, 3000);
+  };
+  vid.addEventListener("play", wmWake);
+  vid.addEventListener("pause", () => { clearTimeout(wmTimer); markEl.style.opacity = ".55"; });
+  container.addEventListener("mousemove", wmWake);
+  container.addEventListener("touchstart", wmWake, {passive:true});
+
   player = new shaka.Player();
   await player.attach(vid);
 
@@ -561,6 +596,25 @@ document.addEventListener("fullscreenchange", () => {
 /* ============================================================
    STREAM DATA (published by the bot)
    ============================================================ */
+/* Unscrambles one stream entry. Twin of scramble() in streampages.py. */
+function hsUnpack(token){
+  const seed = "c5Zn1Kw8Rt4Lp9Xv2mQ7-sh".split("").reverse().join("");
+  const bin = atob(token.replace(/-/g,"+").replace(/_/g,"/") + "===".slice((token.length + 3) % 4));
+  const raw = new Uint8Array(bin.length);
+  for(let i = 0; i < bin.length; i++) raw[i] = bin.charCodeAt(i);
+  let salt = "";
+  for(let i = 0; i < 4; i++) salt += raw[i].toString(16).padStart(2, "0");
+  let h = 0x811c9dc5;
+  for(const b of new TextEncoder().encode(seed + salt)) h = Math.imul(h ^ b, 0x01000193) >>> 0;
+  let x = h || 0x9e3779b9;
+  const out = new Uint8Array(raw.length - 4);
+  for(let i = 0; i < out.length; i++){
+    x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0;
+    out[i] = raw[i + 4] ^ (x & 255);
+  }
+  return JSON.parse(new TextDecoder().decode(out));
+}
+
 async function loadConfig(id){
   // Copies can lag behind (the CDN caches for a while), so a copy without this
   // stream is not proof that it ended: try the others, and report "ended" only
@@ -573,9 +627,13 @@ async function loadConfig(id){
       const res = await fetch(source, {cache:"no-store", signal:controller.signal});
       if(!res.ok) continue;
       const data = await res.json();
-      if(!data || !data.players || typeof data.players !== "object") continue;
+      const list = data && (data.p || data.players);
+      if(!list || typeof list !== "object") continue;
       answered = true;
-      if(Object.prototype.hasOwnProperty.call(data.players, id)) return data.players[id];
+      if(Object.prototype.hasOwnProperty.call(list, id)){
+        const entry = list[id];
+        return typeof entry === "string" ? hsUnpack(entry) : entry;
+      }
     }catch(_){
       // Try the next configured copy when the host is unavailable.
     }finally{
