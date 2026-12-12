@@ -1,5 +1,35 @@
 {
- "streams": {},
- "players": {},
- "updated": "2026-12-10T17:00:54+00:00"
+ "streams": {
+  "c1c3e1732ab70061": {
+   "t": "Malaga vs FC Barcelona",
+   "l": "TSN - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=c1c3e1732ab70061",
+   "h2": ""
+  },
+  "0630a32994ebd136": {
+   "t": "Malaga vs FC Barcelona",
+   "l": "beIN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=0630a32994ebd136",
+   "h2": ""
+  }
+ },
+ "players": {
+  "c1c3e1732ab70061": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
+   },
+   "title": "Malaga vs FC Barcelona - TSN - AQ"
+  },
+  "0630a32994ebd136": {
+   "manifest": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+   "mimeType": "application/dash+xml",
+   "clearKeys": {
+    "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
+   },
+   "title": "Malaga vs FC Barcelona - beIN SPORTS - AQ"
+  }
+ },
+ "updated": "2026-12-12T06:04:21+00:00"
 }
