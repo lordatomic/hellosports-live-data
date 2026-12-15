@@ -1,5 +1,21 @@
 {
- "streams": {},
- "p": {},
- "updated": "2026-12-14T17:34:53+00:00"
+ "streams": {
+  "f5eecf5330d644d1": {
+   "t": "Manchester City vs Bradford",
+   "l": "beIN SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f5eecf5330d644d1",
+   "h2": ""
+  },
+  "d05dab1ea66312c5": {
+   "t": "Real Zaragoza vs FC Barcelona",
+   "l": "PREMIER SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=d05dab1ea66312c5",
+   "h2": ""
+  }
+ },
+ "p": {
+  "f5eecf5330d644d1": "MBUbz5k8ALNCSCvsLZB63Koyj7NSKY-Fuj_zxKolJFqET5h9lh6DQfHToVcRzTXTeh85JKUTSlrVZ2kD-E_tqujbtcwnH13vV_eBi0z46OzrG6No3_ZTISLv7eRhKHd3ny_Xx-6kSd1JplLnpUS-WAVA_KntCOmkfQOR9jSUwukM0UScoX3QKl3xwncsTpejZ2kNCiut6Ybc7Kq47OqJcvnL8F_HLlbzRYDmT7r3oN54owEapdclWma9i6S6ho8Izywg6P1xoN3iwD0lp7Uv8yAnVzZs3Nh7D_JdRrXsHC24K6GNpUC6I4BsxSlOgpvh-cNIZbMm8L7bHi5ETMrIJRDg_A9I6rYMWfeOf4uADyd7_1lPNVZR0Ao7zYD5KX71jWvxHf3c-1CG9E7K00P73Uz35kg9r9RBWSgAYw",
+  "d05dab1ea66312c5": "5px4PQTO2GFLeV6M2WJ0FVdTD01xAkPuXnEY-KskfzHZ2_x-2akgXb3teehmsbI8Ju6gayRZV0hbnTh4vDB_OKEjRaI8f-_AyfIoxAKsNEEWIfHo1cr_6r-7OBqlci2D1U-2SRepCb_04ok-J6cPZNjbvcALvx1fiN5cZruIICBjOj7pnW6qw5Hx-1umtqeYYTdZzk4MBDWrqfK18CVUPMMfbVN0nfn1eCdBYA6apsBQGSpPGu3GujdEgE-whZTyzlKLx0SvkwUQanVOM4Fs-TNfJ3B0NVzEvP6-XKMN3JPXjjuta88W5GJv-nm1FgwpDy8Pj1FfgYhhnknHsQhErBiM7xTEo1nJxKkyoGbLkIvTpI3Q1-ezutcJCxm5JxpwcrtPXw4Ohox-LGwgh8-jZdqp2Kv29NT4PUvl1MUHjP7aVaK7WFqV"
+ },
+ "updated": "2026-12-15T16:48:07+00:00"
 }
