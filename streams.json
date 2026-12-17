@@ -1,17 +1,5 @@
 {
  "streams": {
-  "fb6a89aa0cd17e22": {
-   "t": "Real Ávila vs Real Madrid",
-   "l": "PREMIER SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=fb6a89aa0cd17e22",
-   "h2": "https://aeriswispx.github.io/plyr.html?dtv=https://live05.wecile.app/live/33982309.m3u8"
-  },
-  "72025e10b455bd01": {
-   "t": "Real Ávila vs Real Madrid",
-   "l": "FANCODE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=72025e10b455bd01",
-   "h2": ""
-  },
   "5cc49bae": {
    "t": "Real Ávila vs Real Madrid",
    "l": "Spanish",
@@ -23,25 +11,8 @@
    "l": "Arabic",
    "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828843&key=298a5fb08863d3e7ec37e2ded1df0ee3",
    "h2": ""
-  },
-  "435d43ba5cd5fe22": {
-   "t": "Real Ávila vs Real Madrid",
-   "l": "DAZN DE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=435d43ba5cd5fe22",
-   "h2": ""
-  },
-  "531bbd3fdff527e6": {
-   "t": "Real Ávila vs Real Madrid",
-   "l": "ESPN DEPORTES - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=531bbd3fdff527e6",
-   "h2": ""
   }
  },
- "p": {
-  "fb6a89aa0cd17e22": "3PvcZF7CvCAIaB87Afd0e8o4_YF0_ddPDsIr4pBRYmq3eEP4TS471GCukIJjdfOnSwmeaoAJbiVunUbM4JOVrmz_JyicYgJ0k8H5hGOzYvDwMDDwO1OkjHFSrQ8SQjCH0w0zlnbIjnJ8Qxhyu5MbmMPkcpNBK9HDjpIqbMM4MEmVENU6UDA2N98Z3lpAM2B8FEtflXs0KkkiDFCloGnBVTdixTYRnvwP1rS1ZHG6G0DUzY4WkQbI1uVl-a6hSLmCs5bkmFp1EcW4KPmxq-4KSPDqu9BJYK1FQgXIaOUWObEKxI362loUfcSa4MTq9s0PwEt-NvKkCP9JDE4nzsQkXTeqtC2zUg0z5WE8QCpR8ZERPeeiNNzOnteLlQLPOCskrtP5g9bZM34xxgiaTXP8Itk8JbX1IAGIEAVNykgz",
-  "72025e10b455bd01": "TSnerFATr1snuKPml-322WGvkwRqfgY_mz_mNZ1gWYb3IuyGRD-DMyBKVk3-gwTbg_CY7VksDL1DET5JE4brd3gtsvxTNmNOvoYexF0ibKdxFAKnulabyaLXyUOsU4fsfVfVRJ4aML9GhgP3_B-PnmDH423Ia7RmHaVB70NW27IO8aceYIbvNPHAQhZpNOA6ksGCMDG7mSMRutvf-tRVjwiFYJoR3JGfiy1cQ9C4V0K1ZdH_nxsjuqxA789XazJ4OCCCcvEV7SsL42B_DVbk9oP7xluiexHFpUhPLcpYn-muJOlhKj_rtlGlqwQQn8bpOGjbadbrvdypau6DPUq-zgSt-bHGNibv3myIBNOmpgOigxiuQWkUJKt4IRXf3y-T83RqdkmMJbUkJsxA_Ym5jvui2WLdc7Y",
-  "435d43ba5cd5fe22": "SFDgtMl67a9HeBI8xRvxbyLaOn-MVeEbjVXD_GAnZd-IIu603Ixc083NteufxW38M2a3-gvuq4OzJvOlNKyxEy-2w2jKnLL8LrFCOCicKXIrU2zHlqvikr7xx87cHPxjxA8TBhIYILV4hBNtj5VvIdT0NHQUhBNcVjO85yOrfqBnvqAnH4kXDCcYUU-w83MV9qbj-B1rF734S4_t9rsjwcghz6HLoYMoTb-Sb-30q2cBZzYFkFFJbzNOkMNItNKerQh7ONZIwrU6o70k0o-9E7OQ3cQqq8Za3X0qMcOSoOZZl63yX05cqZR5I7bOKoez5WeIV-GUX0gpjT3-R102Wv7AFs-FJFiyXO2Nbhmgt3HET3d_E6QkwsiG5QHwmhSVeERfyjHp1xfpvKBGi4lCZsqni-fnPDs",
-  "531bbd3fdff527e6": "h-3NuT3tGpL3BpeaF6vrX04xM5TTkJcuEi8_4aDm5fM38XD4hVCnWkFN4i8wPt52fDO_hByD5J9FxVWbr8oRT6AvANB-zJGnhIoMQs2uAUwF3Z6NtbpAUYLcJkQgCB7nOrr3Ih7iLPGkpBc41aMDZpEr7NcjdrxRA-gh5VX_HYnlFPMP8EH9SrgqAA5rn0cwMIDFQFA4eklP8oG80FN38xW623IlFEXgRFYP-cQfSGM3eAPtyj9GQjhjrc3pToj6OSwbaZUSBVq_bPcAiJeLYt3AfArsj9O3cX_sswNPevpcy8UuR4QYZISgMgJCHT35dVCedFI5EqENxx44nwknCJpT0omg_xCKfWFNwjdLBPFW609nCpAZ0GBqe3pzHEdOFr0"
- },
- "updated": "2026-12-17T19:56:07+00:00"
+ "p": {},
+ "updated": "2026-12-17T22:22:07+00:00"
 }
