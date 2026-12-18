@@ -1,18 +1,5 @@
 {
- "streams": {
-  "5cc49bae": {
-   "t": "Real Ávila vs Real Madrid",
-   "l": "Spanish",
-   "h1": "https://aeriswispx.github.io/plyr.html?dtv=https://live05.wecile.app/live/33982309.m3u8",
-   "h2": ""
-  },
-  "b49ce4dd": {
-   "t": "Real Ávila vs Real Madrid",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4828843&key=298a5fb08863d3e7ec37e2ded1df0ee3",
-   "h2": ""
-  }
- },
+ "streams": {},
  "p": {},
- "updated": "2026-12-17T22:22:07+00:00"
+ "updated": "2026-12-18T01:22:13+00:00"
 }
