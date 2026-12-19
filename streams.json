@@ -1,29 +1,5 @@
 {
  "streams": {
-  "40b70cf1495b49c7": {
-   "t": "Liverpool vs Tottenham",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=40b70cf1495b49c7",
-   "h2": ""
-  },
-  "83e191e6": {
-   "t": "Liverpool vs Tottenham",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4741945&key=298a5fb08863d3e7ec37e2ded1df0ee3",
-   "h2": ""
-  },
-  "a74e90eb": {
-   "t": "Liverpool vs Tottenham",
-   "l": "Spanish",
-   "h1": "https://aeriswispx.github.io/plyr.html?dtv=https://live05.wecile.app/live/33982309.m3u8",
-   "h2": ""
-  },
-  "21240a7cc8543b42": {
-   "t": "Liverpool vs Tottenham",
-   "l": "SKY SPORT PL - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=21240a7cc8543b42",
-   "h2": ""
-  },
   "b457e785": {
    "t": "FC Barcelona vs Real Sociedad",
    "l": "Arabic",
@@ -37,9 +13,6 @@
    "h2": ""
   }
  },
- "p": {
-  "40b70cf1495b49c7": "7H1FEte950QKK4C1383I1xm5mO6Qo_zBpbYl8dc7xGj4rzqsT5zkqb6X9tXNGr-FIgmUVNqXG5vfjUyYMIr-6Fz_ilhez9TAQyrSSQqjqKAzzId-TjNb3e7M8iKeWBETyJveFCtuHmNcWCzZSZRVsZWUECxDRmjyXTXnMYIZcOiq28sgLf2bVh9G9VlPfH8ExxEjrg0KHb-Am1Kb72ZsEsojI3GF9JG9eWrXiVk4no9T67Tcj7RFA4_uPZ6EfQtIncvSrdfc-32Gs2Q8nVHndiz1tJ6tj-5PyIg5DutRg9_eXsPlmYgxlkSPHtB0qK_3V6_KrCo3dH1E0KHgXGoO3ZcAZlnCLiWa0YtCMKmfwfCMp9P-IZ_AXzOaWyCHV5MqBpwcCs0LF_tuw7M70jGMxVM-MVp1Jyo",
-  "21240a7cc8543b42": "pbFiV2r2J-oBBvxl_Rx_3uyVGm9uCcW4fcjPzzFRYJMrwhd1EMNQJEhstUOYZ7IlVt6uwjtWaj3xrrLdAnoPJDZ1BRuIWKVw4kvEoTIcwBRoH_jE5NweAjGjVgvgLa2TKMz2_VruFdlrySMUi2P1s6Vq2pUs_6mdt3vgWFJ321IpOx09ZMEqEE3uFWGKs3l3MrnFYvHO_lKoKHbK7MOTiJpGOFGYd60L674H4T7Bu1lT2SpYhv_pPUX7Kt6fkDc67r8OjPzH3xUsHh_9hhrXd21coTb50894RnuAsUHz8GlT7CIIWRkbX5jwjrwjMiAP652Ba-IMgtb8iF7KT9BB_C0k0asOGJPPnm_xJB8fITBrWCrtkFn9kSRlFkQJnUBTrNl_PwUosWYwCpWI4FXjv12MrI6GSMXS"
- },
- "updated": "2026-12-19T22:22:07+00:00"
+ "p": {},
+ "updated": "2026-12-19T22:52:13+00:00"
 }
