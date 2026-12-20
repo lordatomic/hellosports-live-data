@@ -1,41 +1,5 @@
 {
  "streams": {
-  "5976f993ee950438": {
-   "t": "Deportivo A Coruña vs Real Madrid",
-   "l": "DAZN SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=5976f993ee950438",
-   "h2": ""
-  },
-  "da0f09f191c0044c": {
-   "t": "Deportivo A Coruña vs Real Madrid",
-   "l": "PREMIER SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=da0f09f191c0044c",
-   "h2": ""
-  },
-  "62d6294e172eeb75": {
-   "t": "Deportivo A Coruña vs Real Madrid",
-   "l": "beIN ENGLISH - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=62d6294e172eeb75",
-   "h2": ""
-  },
-  "9bc8d2ccfcf6f637": {
-   "t": "Deportivo A Coruña vs Real Madrid",
-   "l": "FANCODE - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=9bc8d2ccfcf6f637",
-   "h2": ""
-  },
-  "161d44710dbe736d": {
-   "t": "Deportivo A Coruña vs Real Madrid",
-   "l": "D SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=161d44710dbe736d",
-   "h2": ""
-  },
-  "bf340bec90af25c7": {
-   "t": "Deportivo A Coruña vs Real Madrid",
-   "l": "ESPN DEPORTES - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=bf340bec90af25c7",
-   "h2": ""
-  },
   "a8de482d": {
    "t": "Deportivo A Coruña vs Real Madrid",
    "l": "Arabic",
@@ -49,13 +13,6 @@
    "h2": ""
   }
  },
- "p": {
-  "5976f993ee950438": "001zSzNKSgoOJ_96NaU9mXCkINapFXgI0bfBBdrxA955S8AHsozOvMnA7-zn2f_N55iw25NC3AkpK3ofaKqPDA5qLAQCU3N43827hxIDkvvo38ltDQCJzU9_pqUapfegxqZDrlGMAw5qXmfDKhn4TOnXGWE4xUW-5-OfK5JZ7PZK38fPC7D2IxTsd-Dh-_BmTXL2WV35thMDvaaSVzgm1bcTJwvVfmd9pAnvx7KW_-pNODCwCZ5D0xBEf_OjRo61tDGUvDRk6xipkB-CMjrgcEQuecLN4sJMLtoxgi4MZcyIOYX9VXjgH48oV-IwIic-5d10646bJgFgpmlOXrCRa3Esc2XkbGm0ACT9fPwBGDZebR9u6ejUl21o7Mpd916ZNv0FhvtZYXuFF180QMEnSsHXTEgx8d8-AaxKvGnCXLgod_o",
-  "da0f09f191c0044c": "NTZqD5Z4GGJ1_dbuTRhOo_4OhYYj-XrXhILd3uuwgykWlWALJyLAnzQ4pBmWukMHa_45Gm4Pu5Jbh5HfE3TPJHgH5leRQRgbKFhlGyjER4Gns3mwL6VomzXNxNP33ZgOeAd7jG9sNYzq1s985Zk9hgNv4IUTO-h7NQ-TTWq3-kNlEpuKp-aJPUZ3Pr-54ox3bVuB9nUqaeynh3RJy6UB90wWC6yc4MJdsYBojiFvAgrUHDPXYsGHsD4cU4QapcSrCCCqzO_rRVOR_W8TtTPuLBUAR-tHuQVpsreQpOg0CNBKSy_Q_CkXeW6BWVf4RAIwPSoJZ8uDBkiRlg5N5lUSG8ZsRWdkruIRUfjIaYJI0q4M1FEkfWJ3FORkkdWXCreHJ17oZixCdsHeqyisIBxsraldtK967sA37qqseU_4FLzxsNqzIzo",
-  "62d6294e172eeb75": "IGW4q0cGD0i9SY4h4kPgfg4Nm8Tfh4G6n-gAkRnQRsLD-LDCMLmpiq38zPc9o6Ss3I_yFIxsG8hkiR0Pv7AS0nnv8g-aeMei53AWpnHZI8FWGfNpdDBwlvigK3_Uyqx2wAIdnn9AxZbioO5kHwfQad0IOa0r34rnDZKCSBeTW0NHVF2wEm-bL7QmvKXdGla0MBJcevaVarZ34BLslwEeahJo2IJTLmV-1WFTe-KQuQ_t8RAsER8s8Rg7t_EA9lSnMKDRbwzvWR-5QWkOOqsQxdVdmU6UVsEHPnNmwtcQIvfUKsSGpKfjpwMRAXYApTr1-cNpL3ysUpHeI1348rAzvs46x4Dw6COdlWwri7RH4jwUNrlCQVrBnzzqXVAT-wSJsNHpyIkrg09Hma6N22Ynj9jFN29u1LKtAk4i59b68scyW6fd",
-  "9bc8d2ccfcf6f637": "c5UbkXvLYHqn_RNcARTI0j3K734WqyfXfoJXb4DgpByR8XU2ZEUj7fn-OH54LTUhhON6gFSzHt837OTewZ6hR8-8WhlaDYuiT_G0ya8C48ZN7_ZbwdCUBAsV9pEDZFQNtSfFvTqy_e-2pnrlLCuewTbPvP23hRJaJagnTBvY1sAzWZBzBwvw5pz6woypENmYCHOZIOvrYLOFil_sldqI-bg_e9NEceUm4qELf0OTa_pd2xtNGMYMUM0idxwc7y10aCm3rrvTSqDDDWEMDAfGk1mpm5Qc9yrPMlAZn55HbjwCgyPJkDF7Pm-w7RYUOaeqlFmsFX5DRICTTAVT4LMK0jXZW9GGzYrGLIBe_zHHnVsmSnYzX4StILW1yN5oaoJmFFuU2W_6eqKAnEN2gjS-DGFexy4SoUWJ7ExDV0DrMw",
-  "161d44710dbe736d": "LnB3oFxMNAaybsI6zxn5JmMNnE3oLb5rTAAByBAq9SAraWcczJvIDBaepHg34DpIeu3ouFVYqXy-WU-vXNgI09Y5l_fKYOlXAehFIaTAvg3Dnt8qq65yveCdStjeBDnkZh8pqYWmJspLYWmM1HhQfGBF0KggqBJ6MbmIhLMihyHaMv1gna-XeiDnpxPicLPQ1A9wsfG_0QOb2WkrueA3nE65S1K70cNz_etl2dSiGUPRevYmOdxjoL1yqGe_HtFgJCjQP2_TC08xlgxSxiufLX5O3Lhw0MYBWep77GPMDmfgBzPz47hfLox8POl-SDna1g9kwRPwu-XU6MV6dIRsMEWU0NvecQZgLq-hARhArW3JzSbb-90TPiIQDn51MVb8A20-yDyQXsIQqCHX8J1ysm8ojBIJTFSRgvAiAu8HnzE",
-  "bf340bec90af25c7": "Ne7TrSNKEx_PsgPly2HqCGoRE67efq0X0E80elNQb5dQlT_ikBTNLO4q-trpPpxyjEyS5Gm_S6UmIYFhc8TnNfd6JpkQ7PzHm5enhKvvyexGLSL6WgkIdhiZZz8N5Rm8Ehj_9VKlGaBT5bBRvVXNHPUvg_oqV6DRScZq2NtKwXFjKJxkdjZgKHolqJYQGn1wi1kCUuaPfpbbH_aj6yxGAHZnRD1OsCwlf4jucaRLwktl790zSSoMoG_LDZ-zRs4OTnMSuAkeXZE5F9cDQ8w2KsiGXfV9jbJrZGlxCYKBPn72DssTwnuoJzpXznjsQlr1W5bL8eVpN9_qsPFdo2t7LJxIEDDXN0AgrH-APti-QnUQHvysOKM6-cILxoRBD7d3U6GErV1tVsllUw"
- },
- "updated": "2026-12-20T21:54:08+00:00"
+ "p": {},
+ "updated": "2026-12-20T22:23:03+00:00"
 }
