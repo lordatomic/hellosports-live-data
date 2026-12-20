@@ -1,35 +1,5 @@
 {
  "streams": {
-  "8d3d71accb0ffb0f": {
-   "t": "Arsenal vs Manchester United",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=8d3d71accb0ffb0f",
-   "h2": ""
-  },
-  "7b192d3a74dee740": {
-   "t": "Arsenal vs Manchester United",
-   "l": "FUBO SPORTS - ALT",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7b192d3a74dee740",
-   "h2": ""
-  },
-  "83d4f32515d43251": {
-   "t": "Arsenal vs Manchester United",
-   "l": "SKY SPORT PL - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=83d4f32515d43251",
-   "h2": ""
-  },
-  "1f4a2cc6": {
-   "t": "Arsenal vs Manchester United",
-   "l": "Arabic",
-   "h1": "https://912acsss8af382.siiir.online/playerv5.php?match=4741950&key=298a5fb08863d3e7ec37e2ded1df0ee3",
-   "h2": ""
-  },
-  "fb83e183": {
-   "t": "Arsenal vs Manchester United",
-   "l": "Spanish",
-   "h1": "https://aeriswispx.github.io/plyr.html?dtv=https://live05.wecile.app/live/33982309.m3u8",
-   "h2": ""
-  },
   "5976f993ee950438": {
    "t": "Deportivo A Coruña vs Real Madrid",
    "l": "DAZN SPORTS - AQ",
@@ -80,9 +50,6 @@
   }
  },
  "p": {
-  "8d3d71accb0ffb0f": "qA2k6g8AT19PGrCt-a_hDfCfvDxTFsUe7-cvkofV51vp0LJOe_Zrl5Q5K8yDVgNd-GP6tchcYVAQCU5_3uQyRjRNCPlFC3GZ7596JNJHGjxu-M9CKiYmYujTX2sNgyHh4203CMIUnZILBWPuuVH4FuKaMDrhtS3ZrSUnMBfN2rlhOhktCLBKTEgwhzj9f7leEg52osO32pUmfmil9bmGxl2Yn8qbSLZWPrT6isp6hs6EJYABSgCy3pUoOamy2XhaoRno4AmeRMpVVVM6wIX7VJTMlxfDtxerc_fI6_PAFIcUmz-j7RvPHEo2K9RymVOSar075Me9KXsyKcz1xlen-R-pl1VeBi7yG6q192op2Olle-CLgxpwtkEy9AxzdMmJG4nIOw57cAr6IVee_pwfMAwWAU5bC_VwuVLBmdE",
-  "7b192d3a74dee740": "u2D8xt1hWQSgsHgl-jVebWA7RCugue2Kt28xIMhbjw7D1wJV1zaqcjnC-lPlrskGOCCQN7I9wh8oNqeOXC6iQhe-ZYukZMYWXOTOvy_EZkqbFSvppvjmQbHcwJR8BpVd7awuCyjc9TYSt9R2CLX0pDx-SN2YSCb_m14w26GoOempmKZ74AU9eZKfyviFQu6bSd_7WvTdqld_yN1h7IGWWC_Up6FBTX2YNoiQcqya9qdXKB_wl1TyWL2axuEjhSQ02btHIDiR9potQGXTaBCbni1J-G4MuX2iu3CbZBZfpNtmmekBHwRIIZJfhBU8YddPEFnF9at8pZpIy43e6F2TC39dRyRyl9GIPQ0vki7MavJcT59pmQDLMNJEG6b1AIQXI5mJTALy9iumDXhVFbZDiYjYOnOydWbK2f_j-qFv",
-  "83d4f32515d43251": "pzXr-tNvCZzyPPWafy0I842p6ONV5tOf8wfebeONl4hO31llfRSIgacvWLf7eu5b6IKaLcDyWzqVRZgNwEsAizhCbUPBp0Eein44OZQ2aJpD5C1VRNj3-XLBU6hW7FdWzpjbofl3XTGvOepRQtZsPjkf1a5uEFiuvqoFit_dVSKZPVJYYhMH_CR4oAw7i0n2xF7nenCEqk8JfamhqVDs1Rmjq7KfJVUTKX0USKgBiOMWurxE1Ncbq8Fm83WZTUfxJYziIdu7wG3cG7OADADJKYMrGL1J2q1gv1Qkt8YF-D84H4ufUi5TFpBnu5_TZl-lpzSiN9hzwFKPndOjaDubGpMrdXzcKp0Vpy9lFgx-QeXMYHh6M63JyO8vXXBViWd5bHToYeCT9xIgKKmCAiDHe47zJhpiXMA8L3RBYY8w2HX_tM9Q",
   "5976f993ee950438": "001zSzNKSgoOJ_96NaU9mXCkINapFXgI0bfBBdrxA955S8AHsozOvMnA7-zn2f_N55iw25NC3AkpK3ofaKqPDA5qLAQCU3N43827hxIDkvvo38ltDQCJzU9_pqUapfegxqZDrlGMAw5qXmfDKhn4TOnXGWE4xUW-5-OfK5JZ7PZK38fPC7D2IxTsd-Dh-_BmTXL2WV35thMDvaaSVzgm1bcTJwvVfmd9pAnvx7KW_-pNODCwCZ5D0xBEf_OjRo61tDGUvDRk6xipkB-CMjrgcEQuecLN4sJMLtoxgi4MZcyIOYX9VXjgH48oV-IwIic-5d10646bJgFgpmlOXrCRa3Esc2XkbGm0ACT9fPwBGDZebR9u6ejUl21o7Mpd916ZNv0FhvtZYXuFF180QMEnSsHXTEgx8d8-AaxKvGnCXLgod_o",
   "da0f09f191c0044c": "NTZqD5Z4GGJ1_dbuTRhOo_4OhYYj-XrXhILd3uuwgykWlWALJyLAnzQ4pBmWukMHa_45Gm4Pu5Jbh5HfE3TPJHgH5leRQRgbKFhlGyjER4Gns3mwL6VomzXNxNP33ZgOeAd7jG9sNYzq1s985Zk9hgNv4IUTO-h7NQ-TTWq3-kNlEpuKp-aJPUZ3Pr-54ox3bVuB9nUqaeynh3RJy6UB90wWC6yc4MJdsYBojiFvAgrUHDPXYsGHsD4cU4QapcSrCCCqzO_rRVOR_W8TtTPuLBUAR-tHuQVpsreQpOg0CNBKSy_Q_CkXeW6BWVf4RAIwPSoJZ8uDBkiRlg5N5lUSG8ZsRWdkruIRUfjIaYJI0q4M1FEkfWJ3FORkkdWXCreHJ17oZixCdsHeqyisIBxsraldtK967sA37qqseU_4FLzxsNqzIzo",
   "62d6294e172eeb75": "IGW4q0cGD0i9SY4h4kPgfg4Nm8Tfh4G6n-gAkRnQRsLD-LDCMLmpiq38zPc9o6Ss3I_yFIxsG8hkiR0Pv7AS0nnv8g-aeMei53AWpnHZI8FWGfNpdDBwlvigK3_Uyqx2wAIdnn9AxZbioO5kHwfQad0IOa0r34rnDZKCSBeTW0NHVF2wEm-bL7QmvKXdGla0MBJcevaVarZ34BLslwEeahJo2IJTLmV-1WFTe-KQuQ_t8RAsER8s8Rg7t_EA9lSnMKDRbwzvWR-5QWkOOqsQxdVdmU6UVsEHPnNmwtcQIvfUKsSGpKfjpwMRAXYApTr1-cNpL3ysUpHeI1348rAzvs46x4Dw6COdlWwri7RH4jwUNrlCQVrBnzzqXVAT-wSJsNHpyIkrg09Hma6N22Ynj9jFN29u1LKtAk4i59b68scyW6fd",
@@ -90,5 +57,5 @@
   "161d44710dbe736d": "LnB3oFxMNAaybsI6zxn5JmMNnE3oLb5rTAAByBAq9SAraWcczJvIDBaepHg34DpIeu3ouFVYqXy-WU-vXNgI09Y5l_fKYOlXAehFIaTAvg3Dnt8qq65yveCdStjeBDnkZh8pqYWmJspLYWmM1HhQfGBF0KggqBJ6MbmIhLMihyHaMv1gna-XeiDnpxPicLPQ1A9wsfG_0QOb2WkrueA3nE65S1K70cNz_etl2dSiGUPRevYmOdxjoL1yqGe_HtFgJCjQP2_TC08xlgxSxiufLX5O3Lhw0MYBWep77GPMDmfgBzPz47hfLox8POl-SDna1g9kwRPwu-XU6MV6dIRsMEWU0NvecQZgLq-hARhArW3JzSbb-90TPiIQDn51MVb8A20-yDyQXsIQqCHX8J1ysm8ojBIJTFSRgvAiAu8HnzE",
   "bf340bec90af25c7": "Ne7TrSNKEx_PsgPly2HqCGoRE67efq0X0E80elNQb5dQlT_ikBTNLO4q-trpPpxyjEyS5Gm_S6UmIYFhc8TnNfd6JpkQ7PzHm5enhKvvyexGLSL6WgkIdhiZZz8N5Rm8Ehj_9VKlGaBT5bBRvVXNHPUvg_oqV6DRScZq2NtKwXFjKJxkdjZgKHolqJYQGn1wi1kCUuaPfpbbH_aj6yxGAHZnRD1OsCwlf4jucaRLwktl790zSSoMoG_LDZ-zRs4OTnMSuAkeXZE5F9cDQ8w2KsiGXfV9jbJrZGlxCYKBPn72DssTwnuoJzpXznjsQlr1W5bL8eVpN9_qsPFdo2t7LJxIEDDXN0AgrH-APti-QnUQHvysOKM6-cILxoRBD7d3U6GErV1tVsllUw"
  },
- "updated": "2026-12-20T21:24:09+00:00"
+ "updated": "2026-12-20T21:54:08+00:00"
 }
