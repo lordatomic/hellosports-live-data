@@ -1,5 +1,14 @@
 {
- "streams": {},
- "p": {},
- "updated": "2026-12-21T01:24:09+00:00"
+ "streams": {
+  "ed30079f03bf0816": {
+   "t": "Chelsea vs Aston Villa",
+   "l": "SKY SPORT PL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=ed30079f03bf0816",
+   "h2": ""
+  }
+ },
+ "p": {
+  "ed30079f03bf0816": "Y0lcUn66qWcIPoihU8imctvpulf2mLFbNEiTtclrAcppz2y08zDZuBd3hwdscX4cCiW2rt2dARpOl3orQPIZPrGBzwg6q1P8CwtwSNwMt98G-PI_uzEUNfX7CGPjeMjTAezB5vHY6WUXvoUZzfLZ7y3As4MpQmH6fcQtRTi1f72W2ngJ4NK2D9_dpu0f-3-xobMFo5vrpcx1dAC83ikvWg5LkV6HdzICNKynBVMJfBEdW14FjfvNpkwsxGzLVJXW3B-9s8c9c2wSzB5F3yLicXOU19GX-75PklllBzjWMGUziibWUrI8hTB-ppWYncDHdrYQQOZ027ToJTYWqZGAtCF6jqnCv9TteBwkxWx9VN7iWSMrrYS0scF2mqAJLYJuKyuWM_eiIZ0_XRFEbGvPRWa4iGvytCRP"
+ },
+ "updated": "2026-12-21T19:35:03+00:00"
 }
