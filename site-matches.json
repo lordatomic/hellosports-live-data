@@ -70,6 +70,23 @@
    "external": "true"
   },
   {
+   "id": "4741936",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "home-id": "11",
+   "home-ver": "5",
+   "away-id": "108",
+   "away-ver": "24",
+   "start": "2026-12-26T17:30:00+00:00",
+   "sport": "football",
+   "comp-id": "7",
+   "comp-ver": "12",
+   "comp-name": "Premier League",
+   "label": "Featured",
+   "url": "https://helosports.jkssbcares.in/2026/12/hull-city-vs-liverpool.html",
+   "external": "true"
+  },
+  {
    "id": "4741933",
    "home": "Newcastle United",
    "away": "Manchester City",
