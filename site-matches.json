@@ -136,6 +136,23 @@
    "label": "Featured",
    "url": "https://helosports.jkssbcares.in/2026/12/manchester-united-vs-nottingham-forest.html",
    "external": "true"
+  },
+  {
+   "id": "4741939",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "home-id": "10",
+   "home-ver": "3",
+   "away-id": "104",
+   "away-ver": "8",
+   "start": "2026-12-27T19:00:00+00:00",
+   "sport": "football",
+   "comp-id": "7",
+   "comp-ver": "12",
+   "comp-name": "Premier League",
+   "label": "Featured",
+   "url": "https://helosports.jkssbcares.in/2026/12/crystal-palace-vs-arsenal.html",
+   "external": "true"
   }
  ]
 }
