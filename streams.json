@@ -1,28 +1,5 @@
 {
- "streams": {
-  "93b9543fd5042975": {
-   "t": "Ipswich vs Chelsea",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=93b9543fd5042975",
-   "h2": ""
-  },
-  "fcf465d73af1319f": {
-   "t": "Aston Villa vs Liverpool",
-   "l": "FUBO SPORTS - AQ",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=fcf465d73af1319f",
-   "h2": ""
-  },
-  "f595e9b24248c03e": {
-   "t": "Aston Villa vs Liverpool",
-   "l": "FUBO SPORTS - ALT",
-   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=f595e9b24248c03e",
-   "h2": ""
-  }
- },
- "p": {
-  "93b9543fd5042975": "BPnlIBhF2TYwo3Zt5f5XjpcEhxETj58FziqWADBhw_1aT5h12bxne2IOWJEM0XZp7Lptqf-4wWp7AarJLK4i33yVERaFXx5hzaDlAi84JXuxL7NEgF47JsrS3RBYiKiboeDhOMkIFnhiUMqZxbZ4vuzQknUhr0rLvcJ3gYa8d7P1WX4-NVGV7iWcafqspYXOqukwCwuYs-KM_8qQsSUY2auuWNZnoYQoWMJC67iX2T6tAtyj0oAio-twMIFNi_ZEcxV2WEOxn596j1YJCloPZfLPRBNxHs34pY3l5KUqT7ia10ybLEorC65PYQ_4TBl-Wxymd5aQRXniNuCLl81UenV2x2TT3BvYqE1SMV3oAo-7TUUhl6PPtcdtGbcC6KaVzUm1-1rcAeCTaFzPLcSrZ-U4aw",
-  "fcf465d73af1319f": "T7z2VCVm5rnhFTF8LE6lJoXDxVBMq4rvylQpoLwQA5UZhEYOsVjNjuWew8_t54kV34CrW2c8m8-pVjCm4_3puJQNDtGKkODwTl9l6_bFtG7zT5qFziWT24RkXSUpSxBVLFRZodYYs-GohtphPNZi9x4cXd95sHXWIzaV7OHkndXrmQ4tZaxhHAJIknZVejkJS55qVoIYUM-5elb5SF8nGcX8jzfqWi87idqgktdyiI7HgckYAanP9wJg-MzuvifaloYfoliCMB_LTA2XiVAxXlq7KgChT1qH8yYKlRuxSuvJNq4AVeejYvxPKAnxU2A10Y_9FgWgy_m9ab-CSmxsWZpsqcip-PBFP8ebsCYcWDJ4qFlDbsBhq8L0_B23WHct2zazEgJOBdrapQ11i_kVWTK-vqzAYXLNug",
-  "f595e9b24248c03e": "_f8Kb1lw5Htlr0wkSwU1PqjGnT-4PxbhFUzAHYCzJiC1ko8GDaFNjbVbiTSbPbIHeWvjWffY7OUeR5YQ-WjVzZOkE0X1Zuy9CfhQCUg86N6MX3K45j17V8CTwVE6a0bmghC50mdDRZaoPbSo4S4h6LPZb9RFTbij0z6CY3sNPeI0T24TlR2Oro0bzGOkoSSkLX4H4HmAWb9bNq2qqIlOc0fsX94LgolDUCzmnDzk6az3pIn8x7RqIYRjd9CO1j4xUzdGGSFjEAq-Xa_CRH5oIqy3xLWMYGNv5uQLm83iUToY0kQchsUM5EKuUHIGYmsjrMmqjtdfjrlRMNGDE3dXAL-3XUPhPFzi4tGdYJbHA4RQ4hyruwdASTua8mQLxLTxXEwRGKlmvzTszxrisG7QcBvSW68Pop83t3c"
- },
- "updated": "2026-12-30T21:53:14+00:00"
+ "streams": {},
+ "p": {},
+ "updated": "2026-12-30T22:39:14+00:00"
 }
