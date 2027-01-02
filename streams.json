@@ -1,5 +1,35 @@
 {
- "streams": {},
- "p": {},
- "updated": "2027-01-01T21:52:20+00:00"
+ "streams": {
+  "b5a2887aa4469947": {
+   "t": "Brighton vs Manchester United",
+   "l": "TNT SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=b5a2887aa4469947",
+   "h2": ""
+  },
+  "7acf677bc0dc5eca": {
+   "t": "Brighton vs Manchester United",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=7acf677bc0dc5eca",
+   "h2": ""
+  },
+  "1cb634fee02214e5": {
+   "t": "Brighton vs Manchester United",
+   "l": "SKY SPORT PL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1cb634fee02214e5",
+   "h2": ""
+  },
+  "1d69e576015ed2ec": {
+   "t": "Brighton vs Manchester United",
+   "l": "FOX SPORTS PL - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=1d69e576015ed2ec",
+   "h2": ""
+  }
+ },
+ "p": {
+  "b5a2887aa4469947": "4Ty6u2bcJLxoVEYYcrZgpf2LfKqOMoxqd1AyNfA68AqJyHuUnVo7747GEKSHt4k8DCbFSpUCiuXmeGoYJIhO5paroAk-GjZ_wNTg6QAfUoIZWUHXu602rrGy_FpypT48Hyb5ggnVzBThZZumtyfHNGI3bgV45T9sjtsLp8IYldu6RFYlDfJ3ltsZ9mAXr3Iuf72e5PMbdiPsPKeq4TooK6_IBRavsnNt2oDz-sYgVSWcveMPpMK7g0Q-Fold5IUkT8QVWlSWjg5nGfTruVkVT4A1j6kFyUjGHvpJ51csgXxqM_AmGNddIpVzO-TicTjZzZmC2IwJlf6DzkcJXxucj5cGmbdSCjJj_bhW3vNLWkTNQAZPzkKEJ-UjW834P4AEuolrNHslDNQY_cjn3nM6LUjy9f3bw1ySAQ5olS8",
+  "7acf677bc0dc5eca": "-z-ELnjVDFTNaO3Kt0le4QUKA4dzlaoWnWQqx-TXwUG3DzbopvOAoel1wZsea0wa9bpGzSTRFfsXDX0meR4XtaverUDcbeOl_JA5cTL3rKfqrZrikg_M9a4Wft98VFu95kcX4pIbdzozXbs3Ohs8t8UIVxwSQ3iAdxqh-oupn1I4-xFvxxh4RfPXIjf9IBK-TbGMAwDabZZaHOxjmqJQsdlYeEwyCJW2cdasTuGYy37nRSjv2eqrtQVjYmX03NxbyM1leBbV9lfZ8yqZJdX508wDa1gLyHlMfhLcAuNOdKpyFnQnIlNWzgMMmGaZoulqaBDTTCWPDTB5DDRAUZ5MUaYGz-U490nvQ3Rlfo62gYrweLOY6o4_F7LJDul278r0m_SSbkcz0K0LSGwhj0yyThkopUvKp30TeX3DRT7m",
+  "1cb634fee02214e5": "ytxiA53fyEEsoewo4Ex8O71A6LFTmRejUUXT_ALxUfwEBi1TczN_cUtmdZXdtJx5TexntiUyPSzYjpx8ZdJWz7vzi5xuW34_2_W-pUQdxxDcQ0S3ZUiWYeSehc6e_AniRZ0geZ_MNL9mZMk0-x2gKJUObo84RsVbuRuavvZ9s8lhIq-95iZ5u4n-AD7D6ajYs7bVTmzC_bVmhiJe_ezclE1hxizhf87FRYkmbCdsQV75PzFg3zltZWE1ieHInxPhyuLkRdpME79Iqd4hVw_1xaH82o8RlQ5TE7GVG4NzgCxQCeFtWl0RSaN9eIMjJ4YdHa7dnNeq6k9xkwWqpy1NLhaVRsOEOyyx9Jo7rXnFhgXNrRHMzbOhtadIL60Jr23qEaflFbXRhJCJwQ2st8ffRr6hkiMGh0trIQVdJZER8w",
+  "1d69e576015ed2ec": "9fmgr_aUzaomwTR8M-5QZ2jOaVxdFGIcfW0SYWzGLMqjIEiATeyRIwQwHh2j0lnH9DpRTBF8Wba-1tsVJQBOUbg7PWIWgKDDk3reyfo3I7fx5dD_umm_XiFqQwRQnfGhw1HO4W6gGKhsKjLHNw0qb7VR1Cx2r6pCpRDhn06fDVX05uvWZpos4S6vYEWbnMDABpVQRdqVMNFo9XjjNCGX_-DAi65548SWkIccIqvKV8K4JdS1Lzr61IyuybDTJRq7NKA9gLuwKeDFNv1YdpP0z3ELCjOPNwRd_59g4VrEGRX-tDDsjsTx78R9wXgsTwru78yHhuCtlgHeMlFqru-_4zNkg4_0m9ti6ildcZ8leBRwy0zwmwpS63k-izhe0pg6dzJHq56YrJrPUNj7Olo9fEjdiQ8pmHKewyB0BXUO_mk"
+ },
+ "updated": "2027-01-02T12:03:15+00:00"
 }
