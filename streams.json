@@ -62,13 +62,13 @@
   },
   "98d55205d4cb2556": {
    "t": "Bournemouth vs Aston Villa",
-   "l": "FUBO SPORTS - AQ",
+   "l": "PEACOCK - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=98d55205d4cb2556",
    "h2": ""
   },
   "ed93e7aaec0e15ea": {
    "t": "Bournemouth vs Aston Villa",
-   "l": "FOX SPORTS PL - AQ",
+   "l": "FUBO SPORTS - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=ed93e7aaec0e15ea",
    "h2": ""
   },
@@ -76,6 +76,12 @@
    "t": "Bournemouth vs Aston Villa",
    "l": "SKY SPORT PL - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=24ff77e8560f58fb",
+   "h2": ""
+  },
+  "4f9d2826ad38f018": {
+   "t": "Bournemouth vs Aston Villa",
+   "l": "FUBO SPORTS - ALT",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=4f9d2826ad38f018",
    "h2": ""
   }
  },
@@ -90,9 +96,10 @@
   "09545f4daa36f4e2": "M-b7npPosWsrj54b8JqciLkGufWgtV-b2NNCzBs1UUEJd3Zjj578SnBnCHkU3cBAYQoqhccdEJGokyNU3WK8hwRPo-Iq1YcBSDgz-mlz0T0GOzM3wZJvCQ_IgrjvD-ZyFRJK53xEVqyheCJKA4YT9p97nwDgJuyTpSmpXnwWFurAb4xd_JnjCmKFmnd6qeSCVk5VdykydG_h2jFfIITYAb5ihRfgIhG8staeAPViOpZ_kwaVykD1CBBC-exIVpdSXFssiXY18AWGrmdNNmB4ys8Krr5dctyE3JSaDk_8lQjksNomOFwU-mMGQO1zeoK6TlG7iWoCsByB1N-LB-_w8rc_Lo-wzogfSvbasuMEsJaip3rJZcbCX-8wLEzF_IdhMhNZhH9d7MqeAbHFZ3MVFgXPOA",
   "429df94a6fd68152": "eJlF7mKK4GNaQ5_pRJBg2g2t6wRU6iBzCXDmMBUXyyOQia_UbLYi-BZ8Fp5I7WfOp3kkP-J__uz_bXY-bh-LB-NDOf4NTSfhcknmakEIDYZSmRTUiE-19FJ7wzDvxI-erh6F0nryeEwmCXc0radANyQXnWxcGwurx2OrDRZdPkk99AS0KSZi5TQ8msJKXemkW5zvfYOX1LaZIMVHmjhPIGsuTREvij57Ui-zpqV5NN57Hsw0v3_8_WK4bKrNbe244ck5qvoBLzzaF1K8zuPgFLi7XOzWvxDIqt-6wHZNnXso_zrq3B5ijbeYUSwR2It3AcZIJwZ8ce00ty598v7jXIUV0EQizWNNs7FZdeucSSR84jWvhtc5wk6FhsHPyJcEebHuJNNO4hIMiCy4x9wqfPZcKrA",
   "d924e3a09cb31daf": "CO6C8nRBy_Lyx--_qoc_zXXz6C51tnYiLxVy-q2VHuPjuBCrLK_BqbkqkhpyHDA2VzESAkfMIXUSFffFio3c0spkZDtcTWbQ6vEzPZXVUyJkp9X3tEyb4I-1Kh7wbbGKbb80FbUx72FMBEoQlKLKXxKy4QtR63-dS_KNnBzvYKWVj7GgNFWZivuXfhOUAzM1hleNBzD6TpG0ZGLyKjVqE4SRkPprYEm3koO39xJp1kMQd6xmoITPbmgWNfw8ThM_bLU_GTZ7xkgotX4UMJ2LCHH1FETzA29JQRSXjf2BamrtUnnTnttpGGKFwD40bBcdyVT37G6C3ZtQrFD9bGFUL45b1BZh6w_1AGblbECosKqmHsygyQl9UJg4aBPTWR2ObvxH3u4RdNJBfCzWkZhxyS70WA",
-  "98d55205d4cb2556": "B5vW1gdeYLI59CWxBYJEFAG8lpa0VXWvBY_B_W3qwuMm240CizG3vFnOQBXxgiqwA_AdpIdPF_DAPaLuBqsZ2C3M0B7dvFe5kNOswktIcknzlj-wexMan34wE29rbKBwhajSlwB283KR5zJn8aT9ta8GQNn9_wZJdqh41qwVJX50TjDCWhPmIadvk623bzO-ghSF9Uw8ILwzztiOte7Sdmu_xhuU6qO0rhxUT8EAlCW4ENcSx0ukebYLGxjoIxZwZDGJpGzmQ_pDmIdnF9mB7sms0QgnOg7J7sGmGJhIemWLmSVUBAGY5HXoiqVqUN5HiOUl3Xxcg2qzrNP5VupBXHQSoUKmwujt8fep-rNXgBlNPFBqEosiYqY6bgOnq_nSWIlHDENaaUNexhr6ImLdm8DQD3d633Gyt78H",
-  "ed93e7aaec0e15ea": "2v7FHqw9kw_lgN2eUR7JYxopvyLGpoX0HoLVBw70-hmidxNJl59FHqgPRP9lt_To589dX-RNsCeRloSp1mMKmf4FYTjKEkQvLO9LbnVPzAOx_CvExZHXCyzHIbYlkV818c1S9PrBZekcr4248-klP-rY4nZGvKLEw2tRP2v_vLGnzFn2RcJtKHhIdwsmMTP8vDUKfMm6oyiz_Zvf2lyZISV-VKMVds0Wu2Yksmprqrzcpm9Qpj1Cqkc5WwAa0l-3ydQTFo0sEa3d_t9NHvj9yBW_ChXi4nkCjEJRkKM-1WTXL3-HjrKvEt0RwM8kt9XvX0KJnMJ5K25zrM5zwHFV0prtYoksw6BlmBT36a4K8BLQIC79YWhR3PyypudJMpECAzy1XN8L54tFh61ILgaIF9nW_SLHrGZBN4KrLt8",
-  "24ff77e8560f58fb": "4_QBxWV79DfSnMHcS3D8bnWbMaaaVud3urr_xkXq82juCm_PqyFtiX8AwyC9gPFRpLc1Q68vfThGUTC6sje9uwsAzFKbV4y7CtA-rzgWuIq25kygoUF23MylO1Opca4rsKj0-7mWYLSSeG77hjFDCVXqsqJ0wSxteRjn2O2unPjAiV2yIVBU8XUVOVA5mj9yYOh8CHWNhRBwuTzh9pA_sPAB5lg4RcibROesafyvsGJ98iPo_TpnBlU34VIR2YA9pF9JJ4wfXZtaaQ0fnBUaURUMkbE56R_xnye3TmyYFV0aU_3UZUKbLPiqjnu3QCONFeopCe8Fos_3DmZ1WxTMzIZ6f1A3ZBIHYtcy4S9kdXfcETYdXDooNR589D1DJzcDKIt483kSkw7CFs5CQ9c5Ka_f08Uockz0APM1HA"
+  "98d55205d4cb2556": "B5vW1gdeYLI59CWxBYJEFAG8lpa0VXWvBY_B_W3qwuMm240CizG3vFnOQBXxgiqwGvUBpIdPF_DAPaLuBqsZ2C3M0B7dvFe5kNOswktIckmjmmy9JA0MgmlkE29rbKBwhaiGkVEq83HF4Gw2rKP96f8NQ9_6rgZII6h6hK4VJ3ojHDDCWhPmIadvk623bzO-ghSF9Uw8ILwzztiOte7Sdmu_xhuU6qO0rhxUT8EAlCW4ENcSx0ukebYLGxjocBdzbzbY9mjmFqpCyoc3Q9CG7cymhAJzOwyd65ChGpxIemWJmXEFAFXD4iK_3aI_UdsWiOF7i35ThjvoqNX_BOVHUnQSoUKmwujt8fep-rNXgBlNPFBqEosiYqY6bgOnq_nSWIlHDENaaUNe0Ar5Lg3NgK-ve2UL0Cw",
+  "ed93e7aaec0e15ea": "2v7FHqw9kw_lgN2eUR7JYxopvyLGpoX0HoLVBw70-hmidxNJl59FHqgPRP9lt_To7MFUX-RNsCeRloSp1mMKmf4FYTjKEkQvLO9LbnVPzAOl-WDIypbIGz6NIbYlkV818c1Qof6aMrpPrdbnqLclY--JunBG7fXAwTJYPjr97OXwmFn2RcJtKHhIdwsmMTP8vDUKfMm6oyiz_Zvf2lyZISV-VKMVds0Wu2Yksmprqrzcpm9Qpj1Cqkc5WwAa3A-ywtRBEIwsQK6MrdxPTaz9yRG4ChXi7y9Z3UJSx_k-1WSCe3rS2LL9E9wRwpsmvdOxCE6Cy5MpfDlx9ZxzkHoI0prtYoksw6BlmBT36a4K8BLQIC79YWhR3PyypudJMpECAzy1XN8L54tFh7dSQXWLCMTQ-lG3zWYtRuGH",
+  "24ff77e8560f58fb": "4_QBxWV79DfSnMHcS3D8bnWbMaaaVud3urr_xkXq82juCm_PqyFtiX8AwyC9gPFRpLc1Q68vfThGUTC6sje9uwsAzFKbV4y7CtA-rzgWuIq25kygoUF23MylO1Opca4rsKj0-7mWYLSSeG77hjFDCVXqsqJ0wSxteRjn2O2unPjAiV2yIVBU8XUVOVA5mj9yYOh8CHWNhRBwuTzh9pA_sPAB5lg4RcibROesafyvsGJ98iPo_TpnBlU34VIR2YA9pF9JJ4wfXZtaaQ0fnBUaURUMkbE56R_xnye3TmyYFV0aU_3UZUKbLPiqjnu3QCONFeopCe8Fos_3DmZ1WxTMzIZ6f1A3ZBIHYtcy4S9kdXfcETYdXDooNR589D1DJzcDKIt483kSkw7CFs5CQ9c5Ka_f08Uockz0APM1HA",
+  "4f9d2826ad38f018": "xZhubvCIo90zQL-izIH61Pxa2KAMTMymFFIMF39LFb9LOrgM-HU-dPKvDx3uxH3K92hVVKfSkmrZo7ozIJ-Ogh-mfQIT9960rEppF-y4PjPWSqoN-fvdlNArNFzL_x3yFIcq4lqIdICOr-1NeZj4g3ocStvAGhMIKHocWmZ-LteOZu_ghUEtPjpNne4vo2nyOpz_1u2dO5Sq-YQoWLo5TbZg59vs4sDcphGg-v5MJnWy-CtmieU1yC_Ge3shoKORu4ZEH_nKHXC2uncTwHEkb-o-P5iNmd7ec19dqgH_sWC8WYlqhKnIFo6NlwlvWIhpCEj0BpMdaiNVLjuBdBitlATT8tzuitW9zGII99b2TOCNeVDWrusn5Kjsb6J0KAyBkOVCdoyJ6rxPJ0jnBg_zbnppHtZkgKi0po-UfA"
  },
- "updated": "2027-01-02T17:31:14+00:00"
+ "updated": "2027-01-02T17:43:14+00:00"
 }
