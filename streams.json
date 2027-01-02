@@ -1,5 +1,11 @@
 {
  "streams": {
+  "48452e0f92835c2d": {
+   "t": "Liverpool vs Coventry",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=48452e0f92835c2d",
+   "h2": ""
+  },
   "b5a2887aa4469947": {
    "t": "Brighton vs Manchester United",
    "l": "FUBO SPORTS - AQ",
@@ -29,14 +35,22 @@
    "l": "FOX SPORTS PL - AQ",
    "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=30a2f547e6775dd8",
    "h2": ""
+  },
+  "e4c9b140b4d80425": {
+   "t": "Arsenal vs Ipswich",
+   "l": "FUBO SPORTS - AQ",
+   "h1": "https://lordatomic.github.io/hellosports-live-data/shaka-player.html?id=e4c9b140b4d80425",
+   "h2": ""
   }
  },
  "p": {
+  "48452e0f92835c2d": "Rgl2HdahGn4cJ6bhi0B_Hp2UIqWKU-u5KHkBejHNwwkU7HYVyTv7di2loMdDI0Ecjz7fSyHjkCoXLl7PvfBATxZRd1zGI8zXMr_kgnnUUcTSe84FPfmN015eGMZGBzS-6ILanLS4nR_ttFPMSdNL429OBBw0zsSmtvvrNsZ8pFmrG3Y19bzFgHv1JmRI8eBgxUwdGqpFM_lzSIDDxb2Kt7CdrMCOnqgFH6t4h_lVTpsOm7QmU3Y7EQh1hEluPQhXHbaRqgWGA4Erah7UOXukUz-JzljnQfospxoqfvbUh5RS754MuGBvB87yt9r4EZtSG0sn0JbSPnq0v9hsggwT_YazdqRVwG66vR9H5S6Uwer73lu3ExoBK53OdqN9RHIwxZ39tC4tVES9yO8HnV72KfNzheFJzA",
   "b5a2887aa4469947": "4Ty6u2bcJLxoVEYYcrZgpf2LfKqOMoxqd1AyNfA68AqJyHuUnVo7747GEKSHt4k8DCbFSpUCiuXmeGoYJIhO5paroAk-GjZ_wNTg6QAfUoIIWx6cs7corrP2_FpypT48HyasglnYnkbjYpX46nnHZmAyNgZ4tW08id5f9pJEkd69QlYlDfJ3ltsZ9mAXr3Iuf72e5PMbdiPsPKeq4TooK6_IBRavsnNt2oDz-sYgVSWcveMPpMK7g0Q-Fold5IkjQ8AQVlKb319lSfG97FxFTtI22KFWyUqSSKtJ4AUsgXw9ZvUkSYZdLpZ4YbyzJjmJysuOit0GwvnTnBYMXRXMgZcGmbdSCjJj_bhW3vNLWkTNQAZPzkKEJ-UjW834P4AEuolrNHslDNQY_cjnzGgsQjvx6uDdxC-fDG945nAT",
   "7acf677bc0dc5eca": "-z-ELnjVDFTNaO3Kt0le4QUKA4dzlaoWnWQqx-TXwUG3DzbopvOAoel1wZsea0wa-K5AzSTRFfsXDX0meR4XtaverUDcbeOl_JA5cTL3rKepspCmzxzRsrwaft98VFu95kdEtJUddWxjWbhpbxM8tsdcDBlDQimDek6i8NakylQ2rRFvxxh4RfPXIjf9IBK-TbGMAwDabZZaHOxjmqJQsdlYeEwyCJW2cdasTuGYy37nRSjv2eqrtQVjYmX03tdcyp5ncBfV8wPa8XnPKtOs0Z5XbFgInngefxTdV7dOdKp3ESQlfgYEl1MMx2mfouhobEXXTCTXWWR5XjYQBJoZWaYGz-U490nvQ3Rlfo62gYrweLOY6o4_F7LJDul278r0m_SSbkcz0K0LSGwhnVekIWorulbMoA4edBzTNmE",
   "1cb634fee02214e5": "ytxiA53fyEEsoewo4Ex8O71A6LFTmRejUUXT_ALxUfwEBi1TczN_cUtmdZXdtJx5QPhhtiUyPSzYjpx8ZdJWz7vzi5xuW34_2_W-pUQdxxCcUEqpN1uNMqDQhc6e_AniRZ11eczJP-liZJ9i_h6gfpYIbY08RsIL40_Ltat_sME_dq-95iZ5u4n-AD7D6ajYs7bVTmzC_bVmhiJe_ezclE1hxizhf87FRYkmbCdsQV75PzFg3zltZWE1ieHImhC3y7blRdpME7pI-N0jWAj2x_GgiooWxwAPQ7aSS9NzgCwGBrs7W10VG6pyL4MmdIRLTqvfndeu5U1zywWq9XsceRaVRsOEOyyx9Jo7rXnFhgXNrRHMzbOhtadIL60Jr23qEaflFbXRhJCJwQ2sotnEKc2ijT4A80gHLAg8KJQR8w",
   "1d69e576015ed2ec": "9fmgr_aUzaomwTR8M-5QZ2jOaVxdFGIcfW0SYWzGLMqjIEiATeyRIwQwHh2j0lnH_zRYTBF8Wba-1tsVJQBOUbg7PWIWgKDDk3reyfo3I7f37sDisnS4WmcmQwRQnfGhw1Gf4m71FKlpKzLOYQYqNrNXjC4jr_lF90zuzk_ODwr0tuvWZpos4S6vYEWbnMDABpVQRdqVMNFo9XjjNCGX_-DAi65548SWkIccIqvKV8K4JdS1Lzr61IyuybDTLE7oMKNpgr29LOOVZqtYcMPyzyUHCj7YPl9cqc9ltFbEGRWvvTrv1MD16Z95kXt8QQ606MKGguGuzQeOM1A_-7i2sjNkg4_0m9ti6ildcZ8leBRwy0zwmwpS63k-izhe0pg6dzJHq56YrJrPUNj7L148fEjdiQ8p6wKCry15ZGV9oQ",
-  "30a2f547e6775dd8": "9Jzc9O8eMS8c3B41T5kpHS3izhlrYi7QUD1IlP6q-rOTrNPQYII17uqW7SXeQyoGBuXoGJWG8xIhE8-4h_uVDnSDeWAaNYF8-qShanbjRA2vxwp-C72FvhmBCGeqEVwHMckCzk-jcXIvv1_YcFZFsGgkgTqFs5BV4AkSzEpAc5-TXQeMX47ZYzjnpj6CODC0bMfPVY4oiGXXrqrvbRAsgIr_xzL4Aju8xSLkEO5O1Tp6S4Q0jPAUWswwlCa_hk6oqCEyi-MgmdGGpYZwm9eeC8lF08QXRu-igv9V-eaYkbtmL6iOv0VONBo0No09DrA6K4uOpJkbkYDPicKcpW7xOJAg2KPCsSBJG4wPLqeV-w6ydqVAKcjr-JLZjZh_7H-dh0enf3fMvDP0oAvldEcWzmi7ftOxgV9PbadJ8O-M1WI"
+  "30a2f547e6775dd8": "9Jzc9O8eMS8c3B41T5kpHS3izhlrYi7QUD1IlP6q-rOTrNPQYII17uqW7SXeQyoGBuXoGJWG8xIhE8-4h_uVDnSDeWAaNYF8-qShanbjRA2vxwp-C72FvhmBCGeqEVwHMckCzk-jcXIvv1_YcFZFsGgkgTqFs5BV4AkSzEpAc5-TXQeMX47ZYzjnpj6CODC0bMfPVY4oiGXXrqrvbRAsgIr_xzL4Aju8xSLkEO5O1Tp6S4Q0jPAUWswwlCa_hk6oqCEyi-MgmdGGpYZwm9eeC8lF08QXRu-igv9V-eaYkbtmL6iOv0VONBo0No09DrA6K4uOpJkbkYDPicKcpW7xOJAg2KPCsSBJG4wPLqeV-w6ydqVAKcjr-JLZjZh_7H-dh0enf3fMvDP0oAvldEcWzmi7ftOxgV9PbadJ8O-M1WI",
+  "e4c9b140b4d80425": "nbEjiAa3FNof1VHFuoI0_JfuYMZ1pE4LOBmTlObLjpc7Ibs7nSuQk8W1ormM4gkH-Rllvc-5WYFrKhaBCLq0U84nXZpdTxLdKtRHtly9_Z6x7RQz_1egh8oKsylGil_AJ9FFyBHzhw02blQIC07A1Re5mJ4MDvZxiEd2uSuaU1xal764JalE9ZHedhh49uEBnwSuWIGYsiWs5408rNky0cLTCdkIv9CasRZsm9NAUyLxdUKneJOWs0wCdrMrSB37DXDb5i-RtZA_XjRCEIEu3g8A0efbiAiimmvoxUoW7GESB4YiREc5Zd3SB-rS1evkPYLZqu-t2pshGAtSPX_bnDd8jyhLSJbCyLWXlJQm2kIKrLvCJoj2jZk402CMWGJpnU8fQPe4IwOtKA3z9lN6Qs9u_w"
  },
- "updated": "2027-01-02T12:35:15+00:00"
+ "updated": "2027-01-02T14:57:15+00:00"
 }
